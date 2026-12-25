@@ -36,17 +36,27 @@ body{
 
 header{
     padding:20px 16px 16px;
-    border-bottom:4px solid var(--acc)
+    border-bottom:4px solid var(--acc);
+    position:sticky;
+    top:0;
+    z-index:30;
+    background:var(--bg)
+}
+
+.wrap{
+    max-width:700px;
+    margin:0 auto;
+    width:100%
 }
 
 h1{
     font-size:1.6em;
     font-weight:500;
-    margin:0 0 16px
+    margin:0 0 14px
 }
 
 main{
-    padding:20px 16px;
+    padding:20px 16px 32px;
     max-width:700px;
     margin:auto
 }
@@ -169,38 +179,16 @@ input{
 
 button:disabled{opacity:.45}
 
-header nav.row{
-    display:flex;
-    gap:6px;
-    flex-wrap:wrap;
-    margin:0
-}
-
-header nav.row a{
-    display:inline-flex;
-    align-items:center;
-    justify-content:center;
-    text-decoration:none;
-    color:inherit;
-    border:1.5px solid #cbd5e1;
-    border-radius:999px;
-    padding:7px 11px;
-    font-size:12px;
-    line-height:1.1;
-    white-space:nowrap
-}
-
-header nav.row a.on{
-    background:#fff;
-    color:#0f172a;
-    border-color:#fff
-}
+nav{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px}
+header a{text-decoration:none;color:inherit;border:1.5px solid #cbd5e1;border-radius:30px;padding:10px 6px;font-size:.82em;font-weight:600;text-align:center;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+header a.on{background:#fff;color:#0f172a;border-color:#fff}
 </style>
 </head>
 
 <body>
 
 <header>
+  <div class="wrap">
     <h1>Avtovağzal st. A. Babayev</h1>
 
     <div class="row" style="flex-wrap:nowrap">
@@ -214,18 +202,18 @@ header nav.row a.on{
         <button id="plus">A+</button>
     </div>
 
-    <nav class="row" style="margin:0">
+    <nav>
         <a href="./index.html">Ana Səhifə</a>
-        <a href="suallar.html" class="on">Suallar</a>
-        <a href="viktorina.html">Viktorina</a>
-        <a href="movzular.html">Mövzular</a>
-        <a href="xerite.html">Xəritə</a>
+        <a href="./suallar.html" class="on">Suallar</a>
+        <a href="./viktorina.html">Viktorina</a>
+        <a href="./movzular.html">Mövzular</a>
+        <a href="./xerite.html">Xəritə</a>
     </nav>
+  </div>
 </header>
 
 <main id="main"></main>
 
-<!-- Mövcud sual faylları -->
 <script src="./data-it.js"></script>
 <script src="./data-tunel.js"></script>
 <script src="./data-tiq.js"></script>
@@ -233,8 +221,6 @@ header nav.row a.on{
 <script src="./data-istifade.js"></script>
 <script src="./data-hspn.js"></script>
 <script src="./data-abmn.js"></script>
-
-<!-- Yeni elektrik sualları -->
 <script src="./data-elektrik.js"></script>
 
 <script>
@@ -242,12 +228,9 @@ const $ = id => document.getElementById(id);
 
 function el(tag,cls,text,parent){
     const e=document.createElement(tag);
-
     if(cls)e.className=cls;
     if(text!=null)e.textContent=text;
-
     (parent||$("main")).append(e);
-
     return e;
 }
 
@@ -258,12 +241,10 @@ function btn(cls,text,fn,parent){
 }
 
 let fs=13;
-
 const size=d=>{
     fs=Math.min(24,Math.max(13,fs+d));
     document.documentElement.style.setProperty("--fs",fs+"px");
 };
-
 $("minus").onclick=()=>size(-2);
 $("plus").onclick=()=>size(2);
 
@@ -271,7 +252,6 @@ const elektrikRaw = Array.isArray(window.elektrik_q)
     ? window.elektrik_q
     : (Array.isArray(window.Window?.elektrik_q) ? window.Window.elektrik_q : []);
 
-// Bütün sual mənbələri
 const ALL_SOURCES=[
     window.IT_Q,
     window.EXTRA_Q,
@@ -281,8 +261,6 @@ const ALL_SOURCES=[
     window.ISTIFADE_Q,
     window.HSPN_Q,
     window.ABMN_Q,
-
-    // Elektrik təhlükəsizliyi sualları
     elektrikRaw.map(item=>({
         cat:"Elektrik təhlükəsizliyi",
         q:item?.sual ?? item?.q,
@@ -290,204 +268,102 @@ const ALL_SOURCES=[
     }))
 ];
 
-// Sualları vahid formata salırıq
 function normalizePool(){
-
     const seen=new Set();
     const out=[];
 
     ALL_SOURCES.forEach((arr,sIdx)=>{
-
         if(!Array.isArray(arr))return;
-
         arr.forEach((item,idx)=>{
-
             if(!item)return;
-
             const cat=(item.cat||item.k||"Ümumi").trim();
-
             const q=(item.q||item.s||"").trim();
-
-            const a=(
-                item.a||
-                (Array.isArray(item.v)?item.v[0]:"")||
-                ""
-            ).trim();
-
+            const a=(item.a||(Array.isArray(item.v)?item.v[0]:"")||"").trim();
             if(!q||!a)return;
-
             const key=`${cat}|${q}`;
-
             if(seen.has(key))return;
-
             seen.add(key);
-
             out.push({
                 id:`${sIdx+1}-${item.id??(idx+1)}`,
                 cat,
                 q,
                 a
             });
-
         });
-
     });
 
     return out;
 }
 
 const Q=normalizePool();
-
-const cats=[
-    "Hamısı",
-    ...Array.from(new Set(Q.map(x=>x.cat)))
-];
-
+const cats=["Hamısı",...Array.from(new Set(Q.map(x=>x.cat)))];
 const low=s=>s.toLocaleLowerCase("az");
 
 let activeCat="Hamısı";
 let pg=0;
-
 const PER=50;
 
-// Sualların siyahısı
 function list(){
-
     const f=low($("find").value.trim());
-
     const rows=Q.filter(item=>{
-
-        const catOk=
-            activeCat==="Hamısı"||
-            item.cat===activeCat;
-
-        const textOk=
-            !f||
-            low(`${item.cat} ${item.q} ${item.a}`).includes(f);
-
+        const catOk=activeCat==="Hamısı"||item.cat===activeCat;
+        const textOk=!f||low(`${item.cat} ${item.q} ${item.a}`).includes(f);
         return catOk&&textOk;
     });
 
-    // Kateqoriya düymələri
     const chips=el("div","row");
-
     cats.forEach(c=>{
-
-        const cnt=c==="Hamısı"
-            ?Q.length
-            :Q.filter(x=>x.cat===c).length;
-
+        const cnt=c==="Hamısı"?Q.length:Q.filter(x=>x.cat===c).length;
         btn(
             "chip"+(c===activeCat?" on":""),
             `${c} (${cnt})`,
-            ()=>{
-                activeCat=c;
-                pg=0;
-                render();
-            },
+            ()=>{activeCat=c;pg=0;render();},
             chips
         );
-
     });
 
-    el(
-        "p",
-        "soft",
-        `Tapılan suallar: ${rows.length}. Sualın üstünə toxunun, düzgün cavab açılsın.`
-    );
+    el("p","soft",`Tapılan suallar: ${rows.length}. Sualın üstünə toxunun, düzgün cavab açılsın.`);
 
     if(!rows.length){
-
-        el(
-            "p",
-            "soft",
-            "Heç nə tapılmadı. Başqa söz və ya bölmə seçin."
-        );
-
+        el("p","soft","Heç nə tapılmadı. Başqa söz və ya bölmə seçin.");
         return;
     }
 
-    // Səhifələmə
     const pages=Math.ceil(rows.length/PER);
-
     pg=Math.max(0,Math.min(pg,pages-1));
 
     rows.slice(pg*PER,(pg+1)*PER).forEach((item,idx)=>{
-
         const d=el("details","q");
-
         const s=el("summary","",null,d);
-
         const t=el("span","",null,s);
-
-        el(
-            "b",
-            "",
-            `${pg*PER+idx+1}. `,
-            t
-        );
-
+        el("b"," ",`${pg*PER+idx+1}. `,t);
         t.append(item.q);
-
         el("span","cat-tag",item.cat,d);
-
         el("div","v ok",item.a,d);
-
     });
 
     if(pages<2)return;
 
-    el(
-        "p",
-        "soft",
-        `Səhifə ${pg+1}/${pages}`
-    );
+    el("p","soft",`Səhifə ${pg+1}/${pages}`);
 
     const nav=el("div","row");
-
     for(let n=0;n<pages;n++){
-
         btn(
             "chip"+(n===pg?" on":""),
             `${n*PER+1}–${Math.min(rows.length,(n+1)*PER)}`,
-            ()=>{
-                pg=n;
-                render();
-                scrollTo(0,0);
-            },
+            ()=>{pg=n;render();scrollTo(0,0);},
             nav
         );
-
     }
 
     if(pg+1<pages){
-
-        btn(
-            "main",
-            "Növbəti 50 sual",
-            ()=>{
-                pg++;
-                render();
-                scrollTo(0,0);
-            }
-        );
-
+        btn("main","Növbəti 50 sual",()=>{pg++;render();scrollTo(0,0);});
     }
-
 }
 
-function render(){
-    $("main").textContent="";
-    list();
-}
-
-$("find").oninput=()=>{
-    pg=0;
-    render();
-};
-
+function render(){$("main").textContent="";list();}
+$("find").oninput=()=>{pg=0;render();};
 render();
-
 </script>
 
 </body>
