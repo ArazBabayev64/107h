@@ -1,4 +1,4 @@
-const CACHE_NAME = "hsmm-v24";
+const CACHE_NAME = "hsmm-v25";
 const ASSETS = [
   "./",
   "./index.html",
