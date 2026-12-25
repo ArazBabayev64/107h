@@ -19,11 +19,20 @@ nav{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px}
 header a{text-decoration:none;color:inherit;border:1.5px solid #cbd5e1;border-radius:30px;padding:10px 6px;font-size:.82em;font-weight:600;text-align:center;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 header a.on{background:#fff;color:#0f172a;border-color:#fff}
 .card{background:var(--card);border-left:5px solid var(--acc);border-radius:18px;padding:20px;border-top:1px solid var(--line);border-right:1px solid var(--line);border-bottom:1px solid var(--line);margin-bottom:14px}
-.card h2{font-size:1.2em;margin:0 0 10px;color:var(--acc)}
+.card-head{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:10px}
+.card h2{font-size:1.2em;margin:0;color:var(--acc)}
 .card p{margin:0 0 10px;color:var(--text)}
 .card p:last-child{margin-bottom:0}
 .soft{color:var(--soft);font-size:.9em}
 a.mail{color:#f97316;text-decoration:none;font-weight:600}
+button.music-btn{background:none;border:1.5px solid #cbd5e1;border-radius:30px;padding:7px 14px;color:inherit;font:inherit;font-size:.85em;font-weight:600;cursor:pointer;white-space:nowrap}
+button.music-btn.on{background:#fff;color:#0f172a;border-color:#fff}
+details.card{padding:0;overflow:hidden}
+details.card summary{list-style:none;display:flex;align-items:center;gap:10px;padding:20px;cursor:pointer;font-size:1.2em;font-weight:600;color:var(--acc)}
+details.card summary::-webkit-details-marker{display:none}
+details.card summary::after{content:"▼";margin-left:auto;font-size:.75em;color:var(--soft)}
+details.card[open] summary::after{content:"▲"}
+details.card .body{padding:0 20px 20px}
 </style>
 </head>
 <body>
@@ -43,16 +52,21 @@ a.mail{color:#f97316;text-decoration:none;font-weight:600}
 <main>
   <div class="wrap">
     <div class="card">
-      <h2>Tətbiq haqqında</h2>
+      <div class="card-head">
+        <h2>Tətbiq haqqında</h2>
+        <button id="musicBtn" class="music-btn" type="button" aria-pressed="false">🔇 Musiqi: Off</button>
+      </div>
       <p>Burada test sualları, taymerli viktorina rejimi, mövzu üzrə qaydalar və Bakı Metrosunun xətt xəritəsi bir yerdə toplanıb.</p>
       <p class="soft">Bu tətbiq işarəvermə, texniki istismar qaydaları, manevr işləri, sürət hədləri və elektrik təhlükəsizliyi üzrə bilikləri rahat öyrənmək və təkrarlamaq üçün hazırlanıb. Versiya: 2026.</p>
     </div>
 
-    <div class="card">
-      <h2>Hazırlayanlar haqqında</h2>
-      <p><strong>Tətbiqi Hazırlayan:</strong> Araz Babayev — "Bakı Metropoliteni" QSC, <strong>Avtovağzal</strong> stansiyasının əməkdaşı.</p>
-      <p><strong>Sualları tərtib etdilər:</strong> Müstəcəb Qurbanov | Nəsiman Səttarov</p>
-    </div>
+    <details class="card">
+      <summary>Hazırlayanlar haqqında</summary>
+      <div class="body">
+        <p><strong>Tətbiqi Hazırlayan:</strong> Araz Babayev — "Bakı Metropoliteni" QSC, <strong>Avtovağzal</strong> stansiyasının əməkdaşı.</p>
+        <p><strong>Sualları tərtib etdilər:</strong> Müstəcəb Qurbanov | Nəsiman Səttarov</p>
+      </div>
+    </details>
 
     <div class="card">
       <h2>Əlaqə</h2>
@@ -61,7 +75,46 @@ a.mail{color:#f97316;text-decoration:none;font-weight:600}
   </div>
 </main>
 
+<audio id="bgMusic" src="./audio/about.mp3" loop preload="none"></audio>
+
 <script>
+const bgMusic = document.getElementById("bgMusic");
+const musicBtn = document.getElementById("musicBtn");
+
+function syncMusicUI(isOn) {
+  musicBtn.classList.toggle("on", isOn);
+  musicBtn.setAttribute("aria-pressed", String(isOn));
+  musicBtn.textContent = isOn ? "🔊 Musiqi: On" : "🔇 Musiqi: Off";
+}
+
+function stopMusic(resetTime = false) {
+  bgMusic.pause();
+  if (resetTime) bgMusic.currentTime = 0;
+  syncMusicUI(false);
+}
+
+musicBtn.addEventListener("click", async () => {
+  if (!bgMusic.paused) {
+    stopMusic(true);
+    return;
+  }
+  try {
+    await bgMusic.play();
+    syncMusicUI(true);
+  } catch (e) {
+    syncMusicUI(false);
+  }
+});
+
+bgMusic.addEventListener("pause", () => {
+  if (bgMusic.ended) syncMusicUI(false);
+});
+
+window.addEventListener("pagehide", () => stopMusic(false));
+document.addEventListener("visibilitychange", () => {
+  if (document.hidden) stopMusic(false);
+});
+
 if ("serviceWorker" in navigator) {
   navigator.serviceWorker.register("./service-worker.js").catch(() => {});
 }
