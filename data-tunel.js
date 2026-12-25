@@ -638,3 +638,70 @@ const V={
 };
 window.EXTRA_Q.forEach(x=>{if(V[x.id])x.v=V[x.id]});
 })();
+
+;(function(){
+const V={
+ "254": [
+  "Qadağandır! Meydançasında adamların, alətlərin və materialın olmadığına əmin olmamış qüllənin yerini dəyişmək qadağandır.",
+  "Olar! Meydançasında adamların, alətlərin və materialın olmadığına əmin olmamış yalnız rəhbərin icazəsi ilə dəyişmək olar.",
+  "Qadağandır! Meydançasında adamların, alətlərin və materialın az olduğuna əmin olmamış qüllənin yerini dəyişmək qadağandır.",
+  "Qadağandır! Meydançasında adamların, alətlərin, lakin materialın yox, olmadığına əmin olmamış qüllənin yerini dəyişmək qadağandır."
+ ],
+ "255": [
+  "Qatarların hərəkəti kəsildikdən sonra təmas relsində cərəyan olan zaman müstəsna hallarda dayanmağı tələb edən işarəni qoymaq üçün, qatarı uzunmüddətli gecə dayanmasından sonra qəbul etmək və ya qatarı uzunmüddətli gecə dayanmasına qoyduqdan sonra tunellərdən və yerüstü sahələrdən çıxmaq üçün və yoldəyişdirici qurğunun çevrilməsi, onun qapanması kimi işlərin yerinə yetirilməsi hallarında tunelə tək düşməyə icazə verilir.",
+  "Qatarların hərəkəti kəsildikdən sonra təmas relsində cərəyan olan zaman müstəsna hallarda sürəti azaltmağı tələb edən işarəni qoymaq üçün, qatarı uzunmüddətli gecə dayanmasından sonra qəbul etmək və ya qatarı uzunmüddətli gecə dayanmasına qoyduqdan sonra tunellərdən və yerüstü sahələrdən çıxmaq üçün və yoldəyişdirici qurğunun çevrilməsi, onun qapanması kimi işlərin yerinə yetirilməsi hallarında tunelə tək düşməyə icazə verilir.",
+  "Qatarların hərəkəti kəsildikdən sonra təmas relsində cərəyan olan zaman müstəsna hallarda dayanmağı tələb edən işarəni qoymaq üçün, qatarı qısamüddətli gündüz dayanmasından sonra qəbul etmək və ya qatarı uzunmüddətli gecə dayanmasına qoyduqdan sonra tunellərdən və yerüstü sahələrdən çıxmaq üçün və yoldəyişdirici qurğunun çevrilməsi, onun qapanması kimi işlərin yerinə yetirilməsi hallarında tunelə tək düşməyə icazə verilir.",
+  "Qatarların hərəkəti zamanı təmas relsində cərəyan olan zaman müstəsna hallarda dayanmağı tələb edən işarəni qoymaq üçün, qatarı uzunmüddətli gecə dayanmasından sonra qəbul etmək və ya qatarı uzunmüddətli gecə dayanmasına qoyduqdan sonra tunellərdən və yerüstü sahələrdən çıxmaq üçün və yoldəyişdirici qurğunun çevrilməsi, onun qapanması kimi işlərin yerinə yetirilməsi hallarında tunelə tək düşməyə icazə verilir."
+ ],
+ "256": [
+  "Stansiya növbətçisi, elektrik qatarının maşinisti, təlimatçı maşinist, mərkəzləşmiş məntəqənin operatoru, İMB elektrik mexaniklərinin və yol ustasının yola tək düşməsinə icazə verilir.",
+  "Stansiya növbətçisi, elektrik qatarının maşinisti, təlimatçı maşinist, stansiya rəisinin müavini, İMB elektrik mexaniklərinin və yol ustasının yola tək düşməsinə icazə verilir.",
+  "Stansiya növbətçisi, elektrik qatarının maşinisti, maşinist köməkçisi, mərkəzləşmiş məntəqənin operatoru, İMB elektrik mexaniklərinin və yol ustasının yola tək düşməsinə icazə verilir.",
+  "Stansiya növbətçisi, elektrik qatarının maşinisti, təlimatçı maşinist, mərkəzləşmiş məntəqənin operatoru, İMB elektrik mexaniklərinin və tunel ustasının yola tək düşməsinə icazə verilir."
+ ],
+ "257": [
+  "Qatarların hərəkəti kəsildikdən sonra stansiya növbətçisi.",
+  "Qatarların hərəkəti kəsildikdən sonra yol ustası.",
+  "Qatarların hərəkəti kəsildikdən sonra mərkəzləşmiş məntəqə operatoru.",
+  "Qatarların hərəkəti kəsildikdən sonra İMB elektrik mexaniki."
+ ],
+ "258": [
+  "Stansiya növbətçisinin, mərkəzləşmiş məntəqə operatorunun, İMB elektrik mexaniklərinin və yol ustasının tunelə tək düşməsinə icazə verilir.",
+  "Stansiya növbətçisinin, mərkəzləşmiş məntəqə operatorunun, İMB elektrik mexaniklərinin və tunel ustasının tunelə tək düşməsinə icazə verilir.",
+  "Stansiya növbətçisinin, stansiya rəisinin müavininin, İMB elektrik mexaniklərinin və yol ustasının tunelə tək düşməsinə icazə verilir.",
+  "Stansiya növbətçisinin, mərkəzləşmiş məntəqə operatorunun, enerji təchizatı elektrik mexaniklərinin və yol ustasının tunelə tək düşməsinə icazə verilir."
+ ],
+ "259": [
+  "Yoldəyişdirici qurğunu çəpərləyən svetoforun bağlanmasından sonra icazə verilir.",
+  "Yoldəyişdirici qurğunu çəpərləyən svetoforun açılmasından sonra icazə verilir.",
+  "Yoldəyişdirici qurğunu çəpərləyən svetoforun bağlanmasından əvvəl icazə verilir.",
+  "Yoldəyişdirici qurğunu çəpərləyən svetoforun sönməsindən sonra icazə verilir."
+ ],
+ "260": [
+  "Hərəkətin ölçüləri saatda 30 cüt və bundan az olan vaxt.",
+  "Hərəkətin ölçüləri saatda 20 cüt və bundan az olan vaxt.",
+  "Hərəkətin ölçüləri saatda 40 cüt və bundan az olan vaxt.",
+  "Hərəkətin ölçüləri saatda 30 cüt və bundan çox olan vaxt."
+ ],
+ "261": [
+  "Naryadı metropolitenin, xidmətlərin, distansiyaların, elektrik deposunun rəhbərləri, eləcə də həmin rəhbərlərin əmri ilə təyin olunmuş adamlar verə bilər.",
+  "Naryadı yalnız metropoliten rəisi, eləcə də həmin rəhbərlərin əmri ilə təyin olunmuş adamlar verə bilər.",
+  "Naryadı metropolitenin, xidmətlərin, distansiyaların, elektrik deposunun rəhbərləri, eləcə də stansiya növbətçisinin seçimi ilə təyin olunmuş adamlar verə bilər.",
+  "Naryadı stansiyaların və mərkəzləşmə məntəqələrinin rəhbərləri, eləcə də həmin rəhbərlərin əmri ilə təyin olunmuş adamlar verə bilər."
+ ],
+ "262": [
+  "Verildiyi andan başlayaraq yeddi gün müddətində etibarlıdır.",
+  "Verildiyi andan başlayaraq beş gün müddətində etibarlıdır.",
+  "Verildiyi andan başlayaraq on gün müddətində etibarlıdır.",
+  "Verildiyi andan başlayaraq otuz gün müddətində etibarlıdır."
+ ],
+ "263": [
+  "Bir nüsxə tərtib olunur.",
+  "İki nüsxə tərtib olunur.",
+  "Üç nüsxə tərtib olunur.",
+  "Dörd nüsxə tərtib olunur."
+ ],
+ "264": [
+  "Nəqliyyat Nazirliyinin və şəhər təşkilatlarının qəza və xilasetmə xidmətlərinin (yanğından mühafizə, polis, qaz, su, elektrik xidmətləri və s.) işçiləri elektrik qatarlarının hərəkəti və təmas relsində cərəyan olan vaxt tunellərə, elektrik yarımstansiyalarına, eləcə də yerüstü sahələrə dispeçerin göstərişi ilə stansiya növbətçisi tərəfindən buraxılış sənədi olmadan buraxılırlar. Dispeçerin göstərişi metropolitenin elə bir işçisinin şifahi sifarişinə əsaslanmalıdır ki, o, vəzifəcə distansiya rəisinin müavinindən, təcili texniki yardım və ya bərpa xidmətinin böyük elektrik mexanikindən (böyük ustadan) kiçik olmasın və ya müvafiq xidmətin məsul növbətçisi olsun.",
+  "Nəqliyyat Nazirliyinin və şəhər təşkilatlarının qəza və xilasetmə xidmətlərinin (yanğından mühafizə, polis, qaz, su, elektrik xidmətləri və s.) işçiləri elektrik qatarlarının hərəkəti və təmas relsində cərəyan olan vaxt tunellərə, elektrik yarımstansiyalarına, eləcə də yerüstü sahələrə stansiya rəisinin göstərişi ilə qrup rəhbəri tərəfindən buraxılış sənədi olmadan buraxılırlar. Dispeçerin göstərişi metropolitenin elə bir işçisinin şifahi sifarişinə əsaslanmalıdır ki, o, vəzifəcə distansiya rəisinin müavinindən, təcili texniki yardım və ya bərpa xidmətinin böyük elektrik mexanikindən (böyük ustadan) kiçik olmasın və ya müvafiq xidmətin məsul növbətçisi olsun.",
+  "Nəqliyyat Nazirliyinin və şəhər təşkilatlarının qəza və xilasetmə xidmətlərinin (yanğından mühafizə, polis, qaz, su, elektrik xidmətləri və s.) işçiləri elektrik qatarlarının hərəkəti və təmas relsində cərəyan olan vaxt tunellərə, elektrik yarımstansiyalarına, eləcə də yerüstü sahəl
