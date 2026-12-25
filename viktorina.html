@@ -85,7 +85,8 @@ function buildQuizPool(){
         ? window.elektrik_q.map(item=>({
             cat:"Elektrik təhlükəsizliyi",
             q:String(item?.sual ?? ""),
-            a:String(item?.cavab ?? "")
+            a:String(item?.cavab ?? ""),
+            v:item?.v
           }))
         : [],
       cat:"Elektrik təhlükəsizliyi"
