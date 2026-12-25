@@ -169,3 +169,261 @@ window.elektrik_q = [
         cavab: "4 qrupa: xəbərdaredici, qadağanedici, icazəverici və göstərici plakatlar."
     }
 ];
+
+;(function(){
+const V=[
+ [
+  "Gərginliyi 1000 V-a qədər və gərginliyi 1000 V-dan yuxarı olan elektrik qurğuları.",
+  "Gərginliyi 380 V-a qədər və gərginliyi 380 V-dan yuxarı olan elektrik qurğuları.",
+  "Gərginliyi 660 V-a qədər və gərginliyi 660 V-dan yuxarı olan elektrik qurğuları.",
+  "Gərginliyi 1500 V-a qədər və gərginliyi 1500 V-dan yuxarı olan elektrik qurğuları."
+ ],
+ [
+  "Elektrik enerjisini istehsal edən, çevirən, paylayan və işlədən qurğulara.",
+  "Elektrik enerjisini istehsal edən, çevirən, paylayan və ölçən qurğulara.",
+  "Elektrik enerjisini saxlayan, qoruyan, paylayan və işlədən qurğulara.",
+  "Elektrik enerjisini istehsal edən, ölçən, paylayan və söndürən qurğulara."
+ ],
+ [
+  "TİQ və TTQ.",
+  "TİQ və YTQ.",
+  "TTQ və YTQ.",
+  "TİQ və İşarəvermə üzrə təlimat."
+ ],
+ [
+  "Xüsusi formalı vəsiqə.",
+  "Xüsusi formalı arayış.",
+  "Ümumi formalı vəsiqə.",
+  "Xüsusi formalı jurnal."
+ ],
+ [
+  "Elektrik gərginliyi, cərəyan şiddəti, elektrik müqaviməti.",
+  "Elektrik gərginliyi, cərəyan şiddəti, elektrik gücü.",
+  "Elektrik gərginliyi, cərəyan tezliyi, elektrik müqaviməti.",
+  "Elektrik gücü, cərəyan periodu, elektrik müqaviməti."
+ ],
+ [
+  "Biri uzun və nazik, digəri isə qısa və qalın olan iki paralel xətlə",
+  "Biri qısa və nazik, digəri isə uzun və qalın olan iki paralel xətlə",
+  "Uzunluğu və qalınlığı eyni olan iki paralel xətlə",
+  "Biri uzun və nazik, digəri isə qısa və qalın olan iki kəsişən xətlə"
+ ],
+ [
+  "Müəyyən zaman ərzində naqilin en kəsiyindən keçən yüklü hissəciklərin miqdarına cərəyan şiddəti deyilir.",
+  "Müəyyən zaman ərzində naqilin uzunluğu boyunca keçən yüklü hissəciklərin miqdarına cərəyan şiddəti deyilir.",
+  "Müəyyən zaman ərzində naqilin en kəsiyindən keçən yüklü hissəciklərin sürətinə cərəyan şiddəti deyilir.",
+  "Müəyyən zaman ərzində naqilin izolyasiyasından keçən yüklü hissəciklərin miqdarına cərəyan şiddəti deyilir."
+ ],
+ [
+  "Ölçü vahidi amper (A), ölçü cihazı ampermetrdir.",
+  "Ölçü vahidi amper (A), ölçü cihazı voltmetrdir.",
+  "Ölçü vahidi volt (V), ölçü cihazı voltmetrdir.",
+  "Ölçü vahidi amper (A), ölçü cihazı vattmetrdir."
+ ],
+ [
+  "I hərfi ilə işarə olunur.",
+  "U hərfi ilə işarə olunur.",
+  "R hərfi ilə işarə olunur.",
+  "P hərfi ilə işarə olunur."
+ ],
+ [
+  "İstilik, kimyəvi, maqnit və öldürücü təsirləri vardır.",
+  "İstilik, kimyəvi, maqnit və işıq təsirləri vardır.",
+  "İstilik, kimyəvi, mexaniki və öldürücü təsirləri vardır.",
+  "İstilik, səs, maqnit və öldürücü təsirləri vardır."
+ ],
+ [
+  "Naqildə elektrik cərəyanının keçməsinə mane olan kəmiyyətə elektrik müqaviməti deyilir.",
+  "Naqildə elektrik cərəyanının keçməsinə kömək edən kəmiyyətə elektrik müqaviməti deyilir.",
+  "Naqildə elektrik gərginliyinin yaranmasına mane olan kəmiyyətə elektrik müqaviməti deyilir.",
+  "Cərəyan mənbəyində elektrik cərəyanının keçməsinə mane olan kəmiyyətə elektrik müqaviməti deyilir."
+ ],
+ [
+  "R hərfi ilə işarə olunur.",
+  "I hərfi ilə işarə olunur.",
+  "U hərfi ilə işarə olunur.",
+  "P hərfi ilə işarə olunur."
+ ],
+ [
+  "Ölçü vahidi Om, ölçü cihazı Ommetrdir.",
+  "Ölçü vahidi Om, ölçü cihazı ampermetrdir.",
+  "Ölçü vahidi Volt, ölçü cihazı voltmetrdir.",
+  "Ölçü vahidi Om, ölçü cihazı vattmetrdir."
+ ],
+ [
+  "Elektrik müqavimətinin tərs qiymətinə elektrik keçiriciliyi deyilir. G = 1/R.",
+  "Elektrik müqavimətinin kvadratına elektrik keçiriciliyi deyilir. G = 1/R.",
+  "Elektrik müqavimətinin tərs qiymətinə elektrik keçiriciliyi deyilir. G = U/R.",
+  "Elektrik müqavimətinin tərs qiymətinə elektrik keçiriciliyi deyilir. G = R/I."
+ ],
+ [
+  "l — naqilin uzunluğu, S — naqilin en kəsiyinin sahəsi, ρ — xüsusi müqavimətdir.",
+  "l — naqilin uzunluğu, S — naqilin diametri, ρ — xüsusi müqavimətdir.",
+  "l — naqilin en kəsiyinin sahəsi, S — naqilin uzunluğu, ρ — xüsusi müqavimətdir.",
+  "l — naqilin uzunluğu, S — naqilin en kəsiyinin sahəsi, ρ — xüsusi keçiricilikdir."
+ ],
+ [
+  "Müsbət (+) və mənfi (-) işarələri ilə.",
+  "Faza (F) və sıfır (0) işarələri ilə.",
+  "A və B hərfləri ilə.",
+  "Dalğavari xətt işarəsi ilə."
+ ],
+ [
+  "Elektrik dövrəsinin iki nöqtəsi arasındakı potensiallar fərqinə gərginlik deyilir.",
+  "Elektrik dövrəsinin iki nöqtəsi arasındakı potensialların cəminə gərginlik deyilir.",
+  "Elektrik dövrəsinin iki nöqtəsi arasındakı müqavimətlər fərqinə gərginlik deyilir.",
+  "Elektrik dövrəsinin bir nöqtəsindəki potensiallar fərqinə gərginlik deyilir."
+ ],
+ [
+  "U hərfi ilə işarə olunur.",
+  "I hərfi ilə işarə olunur.",
+  "R hərfi ilə işarə olunur.",
+  "P hərfi ilə işarə olunur."
+ ],
+ [
+  "Ölçü vahidi Volt (V), ölçü cihazı voltmetrdir.",
+  "Ölçü vahidi Volt (V), ölçü cihazı ampermetrdir.",
+  "Ölçü vahidi Vatt (W), ölçü cihazı vattmetrdir.",
+  "Ölçü vahidi Amper (A), ölçü cihazı voltmetrdir."
+ ],
+ [
+  "Ampermetr ardıcıl, voltmetr isə paralel qoşulur.",
+  "Ampermetr paralel, voltmetr isə ardıcıl qoşulur.",
+  "Ampermetr də, voltmetr də ardıcıl qoşulur.",
+  "Ampermetr də, voltmetr də paralel qoşulur."
+ ],
+ [
+  "Cərəyan şiddəti gərginliklə düz, müqavimətlə tərs mütənasibdir. I = U/R.",
+  "Cərəyan şiddəti müqavimətlə düz, gərginliklə tərs mütənasibdir. I = R/U.",
+  "Cərəyan şiddəti həm gərginliklə, həm müqavimətlə düz mütənasibdir. I = U × R.",
+  "Cərəyan şiddəti həm gərginliklə, həm müqavimətlə tərs mütənasibdir. I = 1/(U × R)."
+ ],
+ [
+  "Elektrik cərəyanının gördüyü işin sürətini xarakterizə edən kəmiyyətə elektrik gücü deyilir. P = U × I.",
+  "Elektrik cərəyanının gördüyü işin sürətini xarakterizə edən kəmiyyətə elektrik gücü deyilir. P = U / I.",
+  "Elektrik cərəyanının gördüyü işin ümumi miqdarını xarakterizə edən kəmiyyətə elektrik gücü deyilir. P = U × I.",
+  "Elektrik cərəyanının gördüyü işin sürətini xarakterizə edən kəmiyyətə elektrik gücü deyilir. P = I × R."
+ ],
+ [
+  "Ölçü vahidi Vatt (W), ölçü cihazı vattmetrdir.",
+  "Ölçü vahidi Vatt (W), ölçü cihazı voltmetrdir.",
+  "Ölçü vahidi Volt (V), ölçü cihazı voltmetrdir.",
+  "Ölçü vahidi Om, ölçü cihazı vattmetrdir."
+ ],
+ [
+  "A — sarı, B — yaşıl, C — qırmızı, 0 — ağ (verilmiş materialdakı məlumatdır, standartla yoxlanmalıdır).",
+  "A — yaşıl, B — sarı, C — qırmızı, 0 — ağ (verilmiş materialdakı məlumatdır, standartla yoxlanmalıdır).",
+  "A — sarı, B — qırmızı, C — yaşıl, 0 — ağ (verilmiş materialdakı məlumatdır, standartla yoxlanmalıdır).",
+  "A — sarı, B — yaşıl, C — qırmızı, 0 — qara (verilmiş materialdakı məlumatdır, standartla yoxlanmalıdır)."
+ ],
+ [
+  "Müsbət (+) — qırmızı, mənfi (-) — mavi.",
+  "Müsbət (+) — mavi, mənfi (-) — qırmızı.",
+  "Müsbət (+) — qırmızı, mənfi (-) — qara.",
+  "Müsbət (+) — sarı, mənfi (-) — mavi."
+ ],
+ [
+  "Verilmiş materialda qara göstərilib. Müasir standartlarda qoruyucu torpaqlama naqili adətən sarı-yaşıl rəngdə olur.",
+  "Verilmiş materialda ağ göstərilib. Müasir standartlarda qoruyucu torpaqlama naqili adətən sarı-qırmızı rəngdə olur.",
+  "Verilmiş materialda mavi göstərilib. Müasir standartlarda qoruyucu torpaqlama naqili adətən mavi-yaşıl rəngdə olur.",
+  "Verilmiş materialda qırmızı göstərilib. Müasir standartlarda qoruyucu torpaqlama naqili adətən qara-sarı rəngdə olur."
+ ],
+ [
+  "Torpaqlama və sıfırlama vasitəsilə.",
+  "Torpaqlama və izolyasiya vasitəsilə.",
+  "Sıfırlama və izolyasiya vasitəsilə.",
+  "Torpaqlama və qoruyucu çəpər vasitəsilə."
+ ],
+ [
+  "Zaman keçdikcə qiymətini və istiqamətini (işarəsini) dəyişən cərəyana dəyişən cərəyan deyilir.",
+  "Zaman keçdikcə yalnız qiymətini dəyişən, istiqamətini dəyişməyən cərəyana dəyişən cərəyan deyilir.",
+  "Zaman keçdikcə qiymətini və istiqamətini (işarəsini) dəyişməyən cərəyana dəyişən cərəyan deyilir.",
+  "Naqilin uzunluğu boyunca qiymətini və istiqamətini (işarəsini) dəyişən cərəyana dəyişən cərəyan deyilir."
+ ],
+ [
+  "Zaman keçdikcə qiymətini və istiqamətini (işarəsini) dəyişməyən cərəyana sabit cərəyan deyilir.",
+  "Zaman keçdikcə qiymətini və istiqamətini (işarəsini) dəyişən cərəyana sabit cərəyan deyilir.",
+  "Zaman keçdikcə istiqamətini dəyişməyən, qiymətini isə dəyişən cərəyana sabit cərəyan deyilir.",
+  "Yalnız qoşulma anında qiymətini və istiqamətini (işarəsini) dəyişməyən cərəyana sabit cərəyan deyilir."
+ ],
+ [
+  "Sinusoida əyrisi adlanır.",
+  "Parabola əyrisi adlanır.",
+  "Hiperbola əyrisi adlanır.",
+  "Üfüqi düz xətt adlanır."
+ ],
+ [
+  "Üfüqi düz xəttlə göstərilir.",
+  "Şaquli düz xəttlə göstərilir.",
+  "Sinusoida əyrisi ilə göstərilir.",
+  "Maili düz xəttlə göstərilir."
+ ],
+ [
+  "Cərəyanın bir tam dövr etməsi üçün sərf olunan zamana period deyilir. T hərfi ilə işarə olunur.",
+  "Cərəyanın yarım dövr etməsi üçün sərf olunan zamana period deyilir. T hərfi ilə işarə olunur.",
+  "Cərəyanın bir tam dövr etməsi üçün sərf olunan zamana period deyilir. f hərfi ilə işarə olunur.",
+  "Cərəyanın bir saniyədə etdiyi dövrlərin sayına period deyilir. T hərfi ilə işarə olunur."
+ ],
+ [
+  "Bir saniyədə baş verən tam periodların sayına tezlik deyilir. f = 1/T.",
+  "Bir dəqiqədə baş verən tam periodların sayına tezlik deyilir. f = 1/T.",
+  "Bir saniyədə baş verən tam periodların sayına tezlik deyilir. f = T/2.",
+  "Bir saniyədə baş verən yarım periodların sayına tezlik deyilir. f = 1/T."
+ ],
+ [
+  "Hers (Hz).",
+  "Om (Ω).",
+  "Vatt (W).",
+  "Saniyə (s)."
+ ],
+ [
+  "50 Hz.",
+  "60 Hz.",
+  "25 Hz.",
+  "100 Hz."
+ ],
+ [
+  "Cərəyanın bir saniyədə 50 tam dövr etməsi deməkdir.",
+  "Cərəyanın bir dəqiqədə 50 tam dövr etməsi deməkdir.",
+  "Cərəyanın bir saniyədə 100 tam dövr etməsi deməkdir.",
+  "Cərəyanın bir saniyədə 50 yarım dövr etməsi deməkdir."
+ ],
+ [
+  "Yarımkeçirici diodlardan ibarət düzləndirici qurğu vasitəsilə.",
+  "Transformatorlardan ibarət gücləndirici qurğu vasitəsilə.",
+  "Yarımkeçirici diodlardan ibarət gücləndirici qurğu vasitəsilə.",
+  "Akkumulyatorlardan ibarət düzləndirici qurğu vasitəsilə."
+ ],
+ [
+  "Dartı yarımstansiyalarında dartı qurğuları vasitəsilə.",
+  "Dartı yarımstansiyalarında alçaldıcı transformatorlar vasitəsilə.",
+  "Stansiyaların işıqlandırma yarımstansiyalarında dartı qurğuları vasitəsilə.",
+  "Dartı yarımstansiyalarında akkumulyator batareyaları vasitəsilə."
+ ],
+ [
+  "Dartı transformatoru və düzləndiricidən ibarətdir.",
+  "Dartı transformatoru və akkumulyatordan ibarətdir.",
+  "Güc açarı və düzləndiricidən ibarətdir.",
+  "Dartı transformatoru və dartı mühərrikindən ibarətdir."
+ ],
+ [
+  "Elektrik qatarına.",
+  "Eskalator mühərrikinə.",
+  "Stansiyanın işıqlandırma şəbəkəsinə.",
+  "Tunel ventilyasiya qurğularına."
+ ],
+ [
+  "3 qrupa: izolyasiyaedici, qoruyucu və köməkçi vasitələr.",
+  "2 qrupa: izolyasiyaedici, qoruyucu və köməkçi vasitələr.",
+  "3 qrupa: izolyasiyaedici, torpaqlayıcı və köməkçi vasitələr.",
+  "3 qrupa: əsas, əlavə və köməkçi vasitələr."
+ ],
+ [
+  "4 qrupa: xəbərdaredici, qadağanedici, icazəverici və göstərici plakatlar.",
+  "3 qrupa: xəbərdaredici, qadağanedici, icazəverici və göstərici plakatlar.",
+  "4 qrupa: xəbərdaredici, qadağanedici, icazəverici və daşınan plakatlar.",
+  "4 qrupa: xəbərdaredici, qadağanedici, məcburedici və göstərici plakatlar."
+ ]
+];
+window.elektrik_q.forEach((x,i)=>{if(V[i])x.v=V[i]});
+})();
