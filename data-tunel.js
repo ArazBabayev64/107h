@@ -130,7 +130,7 @@ window.EXTRA_Q = [
   { id: 302, cat: "TUNELƏ KEÇİD QAYDALARI, ƏMƏYİN MÜHAFİZƏSİ, YANĞIN TƏHLÜKƏSİZLİYİ", q: "Tunelə keçid qaydalarının tələblərinin yerinə yetirilməsi kimlər üçün vacibdir?", a: "Hazırkı qaydaların tələblərinin yerinə yetirilməsi bütün metropoliten işçiləri və istifadədə olan tunellərdə və yerüstü sahələrdə iş görən və başqa tapşırıqları yerinə yetirən digər təşkilatların işçiləri üçün zəruridir." },
   { id: 303, cat: "TUNELƏ KEÇİD QAYDALARI, ƏMƏYİN MÜHAFİZƏSİ, YANĞIN TƏHLÜKƏSİZLİYİ", q: "Tunelə keçməzdən əvvəl işçiləri harada qeydiyyata almaq lazımdır?", a: "İşçilər HSM otağında tunelə keçid kitabında qeydiyyatdan keçməlidirlər." },
   { id: 304, cat: "TUNELƏ KEÇİD QAYDALARI, ƏMƏYİN MÜHAFİZƏSİ, YANĞIN TƏHLÜKƏSİZLİYİ", q: "Tunelə və yerüstü sahələrə keçən işçidə hansı işarə ləvazimatları olmalıdır?", a: "Metropoliten işçiləri tunelə və yerüstü sahələrə ancaq işarə jiletləri, fənər və ya bayraqla buraxılırlar." },
-  { id: 305, cat: "TUNELƏ KEÇİD QAYDALARI, ƏMƏYİN MÜHAFİZƏSİ, YANĞIN TƏHLÜKƏSİZLİYİ", q: "Tunelə piyada keçən işçilərin əynindəki paltarına hansı tələblər irəli sürülür?", a: "Əynindəki paltar öz hərəkətlərinə mane olmamalıdır, yaxasının düymələri bağlı olmalıdır ki, külək qaldırmasın və qatarın çıxıntıl.ı hissələrinə, avadanlıqlara ilişməsin, baş geyimi qulaqları örtməməlidir ki, normal eşidə bilsin." },
+  { id: 305, cat: "TUNELƏ KEÇİD QAYDALARI, ƏMƏYİN MÜHAFİZƏSİ, YANĞIN TƏHLÜKƏSİZLİYİ", q: "Tunelə piyada keçən işçilərin əynindəki paltarına hansı tələblər irəli sürülür?", a: "Əynindəki paltar öz hərəkətlərinə mane olmamalıdır, yaxasının düymələri bağlı olmalıdır ki, külək qaldırmasın və qatarın çıxıntılı hissələrinə, avadanlıqlara ilişməsin, baş geyimi qulaqları örtməməlidir ki, normal eşidə bilsin." },
   { id: 306, cat: "TUNELƏ KEÇİD QAYDALARI, ƏMƏYİN MÜHAFİZƏSİ, YANĞIN TƏHLÜKƏSİZLİYİ", q: "Tunelə piyada keçən işçilərin ayaqqabılarına hansı tələblər irəli sürülür?", a: "Ayaqqabı rahat və enli dabanlı olmalıdır. Tunelə və yerüstü sahələrə şap-şaplarda və digər yüngül ayaqqabıda keçmək qadağandır." },
   { id: 307, cat: "TUNELƏ KEÇİD QAYDALARI, ƏMƏYİN MÜHAFİZƏSİ, YANĞIN TƏHLÜKƏSİZLİYİ", q: "Tuneldə işin görülmə müddətinə yandırılmış işıqlar nə əsasla söndürülməlidir?", a: "Tuneldə işin görülmə müddətində yandırılmış işıqlar qatar dispetçerinin işin qurtarması və bütün işçilərin stansiyaya çıxması barədə aldığı məlumat əsasında verdiyi göstərişlə stansiya növbətçisi tərəfindən söndürülür." },
   { id: 308, cat: "TUNELƏ KEÇİD QAYDALARI, ƏMƏYİN MÜHAFİZƏSİ, YANĞIN TƏHLÜKƏSİZLİYİ", q: "Yanğınsöndürmə əməliyyat planının bir nüsxəsi nə üçün böyük xəzinədarda (ABM nəzarətçisində) saxlanılmalıdır?", a: "Yanğınsöndürmə rəhbərinin tələbi üzrə ona təqdim olunmaq üçün. Yanğın platforma səviyyəsində olarsa, növbətçi otağındakı əməliyyat planı yararsız hala düşə bilər; buna görə gələn yanğınsöndürmə qrupuna təqdim etmək üçün bir nüsxə böyük xəzinədarda (ABM nəzarətçisində) saxlanılır." },
@@ -146,3 +146,495 @@ window.EXTRA_Q = [
 if (Array.isArray(window.Q)) {
   window.Q = window.Q.concat(window.EXTRA_Q);
 }
+
+;(function(){
+const V={
+ "174": [
+  "Dielektrik əlcəklər, gərginlik göstəriciləri, izoləedici dəstəyi olan alətlər və izoləedici kəlbətinlər.",
+  "Dielektrik əlcəklər, gərginlik göstəriciləri, izoləedici dəstəyi olan alətlər və rezin xalçalar.",
+  "Dielektrik qaloşlar, gərginlik göstəriciləri, izoləedici dəstəyi olan alətlər və izoləedici kəlbətinlər.",
+  "Dielektrik əlcəklər, daşınan torpaqlayıcı-qısaqapayıcılar, izoləedici dəstəyi olan alətlər və izoləedici kəlbətinlər."
+ ],
+ "175": [
+  "Dielektrik qaloşlar, rezin xalçalar, izoləedici altlıqlar və daşınan torpaqlayıcı-qısaqapayıcılar.",
+  "Dielektrik əlcəklər, rezin xalçalar, izoləedici altlıqlar və daşınan torpaqlayıcı-qısaqapayıcılar.",
+  "Dielektrik qaloşlar, rezin xalçalar, izoləedici altlıqlar və gərginlik göstəriciləri.",
+  "Dielektrik qaloşlar, rezin xalçalar, izoləedici kəlbətinlər və daşınan torpaqlayıcı-qısaqapayıcılar."
+ ],
+ "176": [
+  "Dielektrik əlcəklərdən.",
+  "Dielektrik qaloşlardan.",
+  "İzoləedici kəlbətinlərdən.",
+  "Rezin xalçalardan."
+ ],
+ "177": [
+  "Hərəkət xidmətinin işçiləri.",
+  "Stansiyanın tibb işçiləri.",
+  "Yalnız stansiya rəisi və onun müavini.",
+  "Yalnız stansiya növbətçiləri."
+ ],
+ "178": [
+  "Qrupun çıxışını qeydiyyatdan keçirən stansiyanın növbətçisi, həmin işçiləri tunelə və yerüstü sahələrə buraxan stansiyaların stansiya növbətçilərinə xəbər verməli və bu haqda hər iki stansiyanın tunelə keçid kitabında lazımi qeydlər aparmalıdırlar.",
+  "Qrupun çıxışını qeydiyyatdan keçirən stansiyanın növbətçisi, həmin işçiləri tunelə və yerüstü sahələrə buraxan stansiyaların stansiya növbətçilərinə xəbər verməli və bu haqda yalnız çıxış stansiyasının tunelə keçid kitabında lazımi qeydlər aparmalıdırlar.",
+  "Qrupun çıxışını qeydiyyatdan keçirən stansiyanın növbətçisi, həmin işçiləri tunelə və yerüstü sahələrə buraxan stansiyaların stansiya rəislərinə xəbər verməli və bu haqda hər iki stansiyanın tunelə keçid kitabında lazımi qeydlər aparmalıdırlar.",
+  "İşçiləri tunelə buraxan stansiyanın növbətçisi, həmin işçiləri tunelə və yerüstü sahələrə buraxan stansiyaların stansiya növbətçilərinə xəbər verməli və bu haqda hər iki stansiyanın tunelə keçid kitabında lazımi qeydlər aparmalıdırlar."
+ ],
+ "179": [
+  "Qatar dispetçerinin göstərişi ilə stansiya növbətçisi və təsərrüfat bölmələrinin rəhbərləri həmin işçilərin axtarışı üçün tədbir görməlidirlər.",
+  "Stansiya rəisinin göstərişi ilə stansiya növbətçisi və təsərrüfat bölmələrinin rəhbərləri həmin işçilərin axtarışı üçün tədbir görməlidirlər.",
+  "Qatar dispetçerinin göstərişi ilə stansiya rəisi və polis əməkdaşları həmin işçilərin axtarışı üçün tədbir görməlidirlər.",
+  "Energetika dispetçerinin göstərişi ilə stansiya növbətçisi və təsərrüfat bölmələrinin rəhbərləri həmin işçilərin axtarışı üçün tədbir görməlidirlər."
+ ],
+ "180": [
+  "Daşınan torpaqlayıcı-qısaqapayıcını çıxarmaq üçün əvvəlcə təmas relsinə bərkidilmiş çənbəri, sonra isə hərəkət relsinə bərkidilmiş çənbəri açmaq lazımdır.",
+  "Daşınan torpaqlayıcı-qısaqapayıcını çıxarmaq üçün əvvəlcə hərəkət relsinə bərkidilmiş çənbəri, sonra isə təmas relsinə bərkidilmiş çənbəri açmaq lazımdır.",
+  "Daşınan torpaqlayıcı-qısaqapayıcını çıxarmaq üçün əvvəlcə təmas relsinə bərkidilmiş çənbəri, sonra isə torpaq naqilinə bərkidilmiş çənbəri açmaq lazımdır.",
+  "Daşınan torpaqlayıcı-qısaqapayıcını çıxarmaq üçün əvvəlcə təmas relsinə bərkidilmiş çənbəri, sonra isə hərəkət relsinə bərkidilmiş çənbəri gərginlik altında açmaq lazımdır."
+ ],
+ "181": [
+  "Daşınan torpaqlayıcı-qısaqapayıcını quraşdırmaq üçün təyin olunmuş qaydada təmas relsində gərginlik olmadığını yoxlamaq, daha sonra çənbərlərdən birini hərəkət relsinə bağlamaq və digər sıxıcı çənbəri isə bayır tərəfdən təmas relsinə bağlamaq lazımdır. Sıxıcı çənbərlərin möhkəm bağlanmasını yoxlamaq lazımdır. Daşınan torpaqlayıcının trosunu isə elə yerləşdirmək lazımdır ki, təsərrüfat qatarının hərəkətinə maneə olmasın.",
+  "Daşınan torpaqlayıcı-qısaqapayıcını quraşdırmaq üçün təyin olunmuş qaydada təmas relsində gərginlik olmadığını yoxlamaq, daha sonra çənbərlərdən birini təmas relsinə bağlamaq və digər sıxıcı çənbəri isə bayır tərəfdən hərəkət relsinə bağlamaq lazımdır. Sıxıcı çənbərlərin möhkəm bağlanmasını yoxlamaq lazımdır. Daşınan torpaqlayıcının trosunu isə elə yerləşdirmək lazımdır ki, təsərrüfat qatarının hərəkətinə maneə olmasın.",
+  "Daşınan torpaqlayıcı-qısaqapayıcını quraşdırmaq üçün təyin olunmuş qaydada təmas relsində gərginlik olmadığını yoxlamaq, daha sonra çənbərlərdən birini hərəkət relsinə bağlamaq və digər sıxıcı çənbəri isə iç tərəfdən təmas relsinə bağlamaq lazımdır. Sıxıcı çənbərlərin möhkəm bağlanmasını yoxlamaq lazımdır. Daşınan torpaqlayıcının trosunu isə elə yerləşdirmək lazımdır ki, təsərrüfat qatarının hərəkətinə maneə olmasın.",
+  "Daşınan torpaqlayıcı-qısaqapayıcını quraşdırmaq üçün təyin olunmuş qaydada təmas relsində gərginlik olduğunu yoxlamaq, daha sonra çənbərlərdən birini hərəkət relsinə bağlamaq və digər sıxıcı çənbəri isə bayır tərəfdən təmas relsinə bağlamaq lazımdır. Sıxıcı çənbərlərin möhkəm bağlanmasını yoxlamaq lazımdır. Daşınan torpaqlayıcının trosunu isə elə yerləşdirmək lazımdır ki, təsərrüfat qatarının hərəkətinə maneə olmasın."
+ ],
+ "182": [
+  "Daşınan torpaqlayıcı-qısaqapayıcı elektrik sınağından keçirilmir. 3 ayda 1 dəfə stansiya rəisi tərəfindən baxış keçirilir.",
+  "Daşınan torpaqlayıcı-qısaqapayıcı elektrik sınağından keçirilmir. 6 ayda 1 dəfə stansiya rəisi tərəfindən baxış keçirilir.",
+  "Daşınan torpaqlayıcı-qısaqapayıcı elektrik sınağından keçirilmir. 3 ayda 1 dəfə stansiya növbətçisi tərəfindən baxış keçirilir.",
+  "Daşınan torpaqlayıcı-qısaqapayıcı elektrik sınağından keçirilmir. 1 ayda 1 dəfə stansiya rəisi tərəfindən baxış keçirilir."
+ ],
+ "183": [
+  "Bu məqsəd ilə buxardan, isti qumdan, sudan yaxud lentvari elektrik qızdırıcılarından istifadə olunmalıdır.",
+  "Bu məqsəd ilə buxardan, açıq oddan, sudan yaxud lentvari elektrik qızdırıcılarından istifadə olunmalıdır.",
+  "Bu məqsəd ilə buxardan, isti qumdan, sudan yaxud qaynaq aparatlarından istifadə olunmalıdır.",
+  "Bu məqsəd ilə qaz lampasından, isti qumdan, sudan yaxud lentvari elektrik qızdırıcılarından istifadə olunmalıdır."
+ ],
+ "184": [
+  "Elektrik döşəməyuyan maşınlarda işləyərkən.",
+  "Elektrik qızdırıcı cihazlarda işləyərkən.",
+  "Rubilnikləri qoşub-açarkən.",
+  "Qısaqapayıcıları quraşdırarkən."
+ ],
+ "185": [
+  "12 ayda 1 dəfə.",
+  "6 ayda 1 dəfə.",
+  "24 ayda 1 dəfə.",
+  "36 ayda 1 dəfə."
+ ],
+ "186": [
+  "Gərginlik göstəricilərindən istifadə edərkən, qısaqapayıcıları qoşub-açarkən, daşınan torpaqlayıcı-qısaqapayıcıları qoşub-açarkən, döşəməyuyan maşınlarda işləyərkən və açıq tipli rubilniklərdən istifadə edərkən.",
+  "Gərginlik göstəricilərindən istifadə edərkən, qısaqapayıcıları qoşub-açarkən, daşınan torpaqlayıcı-qısaqapayıcıları qoşub-açarkən, elektrik qızdırıcıları ilə işləyərkən və açıq tipli rubilniklərdən istifadə edərkən.",
+  "Gərginlik göstəricilərindən istifadə edərkən, qısaqapayıcıları qoşub-açarkən, daşınan torpaqlayıcı-qısaqapayıcıları qoşub-açarkən, döşəməyuyan maşınlarda işləyərkən və qapalı tipli açarlardan istifadə edərkən.",
+  "Gərginlik göstəricilərindən istifadə edərkən, qısaqapayıcıları qoşub-açarkən, daşınan torpaqlayıcı-qısaqapayıcıları saxlayarkən, döşəməyuyan maşınlarda işləyərkən və açıq tipli rubilniklərdən istifadə edərkən."
+ ],
+ "187": [
+  "6 ayda 1 dəfə.",
+  "3 ayda 1 dəfə.",
+  "12 ayda 1 dəfə.",
+  "24 ayda 1 dəfə."
+ ],
+ "188": [
+  "Hər stansiyada dörd işarə jileti və dörd işarə fənəri (yerüstü stansiyalarda əlavə olaraq dörd qırmızı və dörd sarı bayraq) olmalıdır.",
+  "Hər stansiyada iki işarə jileti və iki işarə fənəri (yerüstü stansiyalarda əlavə olaraq dörd qırmızı və dörd sarı bayraq) olmalıdır.",
+  "Hər stansiyada dörd işarə jileti və dörd işarə fənəri (yerüstü stansiyalarda əlavə olaraq iki qırmızı və iki sarı bayraq) olmalıdır.",
+  "Hər stansiyada altı işarə jileti və dörd işarə fənəri (yerüstü stansiyalarda əlavə olaraq dörd qırmızı və dörd sarı bayraq) olmalıdır."
+ ],
+ "189": [
+  "Dielektrik əlcəklərdən və dielektrik qaloşlardan istifadə etməlidir.",
+  "Dielektrik əlcəklərdən və rezin xalçadan istifadə etməlidir.",
+  "Dielektrik qaloşlardan və qoruyucu eynəkdən istifadə etməlidir.",
+  "İzoləedici kəlbətinlərdən və dielektrik qaloşlardan istifadə etməlidir."
+ ],
+ "190": [
+  "Elektrik qatarlarının hərəkəti zamanı və təmas relsində cərəyan olan vaxt işçilərin tunelə və yerüstü sahələrə qrup şəklində (2-dən 5 nəfərə qədər) keçməsinə icazə verilir. Belə hallarda qruplar arasında olan interval qatarlar arasında olan intervaldan az olmamalıdır.",
+  "Elektrik qatarlarının hərəkəti zamanı və təmas relsində cərəyan olan vaxt işçilərin tunelə və yerüstü sahələrə qrup şəklində (2-dən 6 nəfərə qədər) keçməsinə icazə verilir. Belə hallarda qruplar arasında olan interval qatarlar arasında olan intervaldan az olmamalıdır.",
+  "Elektrik qatarlarının hərəkəti zamanı və təmas relsində cərəyan olan vaxt işçilərin tunelə və yerüstü sahələrə qrup şəklində (3-dən 8 nəfərə qədər) keçməsinə icazə verilir. Belə hallarda qruplar arasında olan interval qatarlar arasında olan intervaldan az olmamalıdır.",
+  "Elektrik qatarlarının hərəkəti zamanı və təmas relsində cərəyan olan vaxt işçilərin tunelə və yerüstü sahələrə qrup şəklində (2-dən 5 nəfərə qədər) keçməsinə icazə verilir. Belə hallarda qruplar arasında olan interval qatarlar arasında olan intervaldan iki dəfə çox olmalıdır."
+ ],
+ "191": [
+  "Naryadı özündə saxlayır.",
+  "Naryadı qrup rəhbərinə verir.",
+  "Naryadı qatar dispetçerinə verir.",
+  "Naryadı stansiya rəisinə verir."
+ ],
+ "192": [
+  "Stansiya platformasının qurtaracağındakı qapıdan 60 m-dən artıq olan məsafədə yerləşən obyektlərə işçilər elektrik qatarı ilə aparılır və oradan da elektrik qatarı ilə çıxarılırlar.",
+  "Stansiya platformasının qurtaracağındakı qapıdan 40 m-dən artıq olan məsafədə yerləşən obyektlərə işçilər elektrik qatarı ilə aparılır və oradan da elektrik qatarı ilə çıxarılırlar.",
+  "Stansiya platformasının qurtaracağındakı qapıdan 100 m-dən artıq olan məsafədə yerləşən obyektlərə işçilər elektrik qatarı ilə aparılır və oradan da elektrik qatarı ilə çıxarılırlar.",
+  "Stansiya platformasının ortasındakı pilləkəndən 60 m-dən artıq olan məsafədə yerləşən obyektlərə işçilər elektrik qatarı ilə aparılır və oradan da elektrik qatarı ilə çıxarılırlar."
+ ],
+ "193": [
+  "Stansiya platformasının qurtaracağındakı qapıdan 60 m-yə qədər məsafədə yerləşən obyektlərdən piyada çıxırlar.",
+  "Stansiya platformasının qurtaracağındakı qapıdan 40 m-yə qədər məsafədə yerləşən obyektlərdən piyada çıxırlar.",
+  "Stansiya platformasının qurtaracağındakı qapıdan 100 m-yə qədər məsafədə yerləşən obyektlərdən piyada çıxırlar.",
+  "Stansiya platformasının ortasındakı pilləkəndən 60 m-yə qədər məsafədə yerləşən obyektlərdən piyada çıxırlar."
+ ],
+ "194": [
+  "Məlumatı maşinistə qatar dispetçeri və stansiya növbətçisi verir.",
+  "Məlumatı maşinistə qrupun rəhbəri və stansiya rəisi verir.",
+  "Məlumatı maşinistə stansiya rəisi və energetika dispetçeri verir.",
+  "Məlumatı maşinistə qatar dispetçeri və depo növbətçisi verir."
+ ],
+ "195": [
+  "Müstəsna hallarda nasazlığın aradan qaldırılması üçün işçilərin elektrik qatarlarında getməsi zamanı qrupun rəhbəri maşinistə göstərir.",
+  "Müstəsna hallarda nasazlığın aradan qaldırılması üçün işçilərin elektrik qatarlarında getməsi zamanı stansiya növbətçisi maşinistə göstərir.",
+  "Müstəsna hallarda nasazlığın aradan qaldırılması üçün işçilərin elektrik qatarlarında getməsi zamanı qatar dispetçeri maşinistə göstərir.",
+  "Müstəsna hallarda nasazlığın aradan qaldırılması üçün işçilərin elektrik qatarlarında getməsi zamanı qrupun ən təcrübəli üzvü maşinistə göstərir."
+ ],
+ "196": [
+  "Stansiya növbətçisi işçilərin tunelə və yerüstü sahələrə keçməsi üçün qapını açır və ya qatar dispetçerinin göstərişi ilə onları qatara oturdur.",
+  "Stansiya növbətçisi işçilərin tunelə və yerüstü sahələrə keçməsi üçün qapını açır və ya stansiya rəisinin göstərişi ilə onları qatara oturdur.",
+  "Qrupun rəhbəri işçilərin tunelə və yerüstü sahələrə keçməsi üçün qapını açır və ya qatar dispetçerinin göstərişi ilə onları qatara oturdur.",
+  "Stansiya rəisi işçilərin tunelə və yerüstü sahələrə keçməsi üçün qapını açır və ya qatar dispetçerinin göstərişi ilə onları qatara oturdur."
+ ],
+ "197": [
+  "Qruplar arasında olan interval qatarlar arasında olan intervaldan az olmamalıdır.",
+  "Qruplar arasında olan interval qatarlar arasında olan intervaldan iki dəfə az olmalıdır.",
+  "Qruplar arasında olan interval 10 dəqiqədən az olmamalıdır.",
+  "Qruplar arasında olan interval qatarlar arasında olan intervaldan az olmalıdır."
+ ],
+ "198": [
+  "2 qrupa bölünür, qatarlararası intervalla buraxılır (4-2).",
+  "2 qrupa bölünür, qatarlararası intervalla buraxılır (5-1).",
+  "2 qrupa bölünür, hər ikisi birlikdə buraxılır (3-3), eyni vaxtda.",
+  "Bölünmür, bir qrup şəklində, qatarlararası intervalla buraxılır (6)."
+ ],
+ "199": [
+  "3 qrupa bölünür, qatarlararası intervalla buraxılır (5-4-2).",
+  "3 qrupa bölünür, qatarlararası intervalla buraxılır (5-5-1).",
+  "2 qrupa bölünür, qatarlararası intervalla buraxılır (6-5).",
+  "3 qrupa bölünür, qatarlararası intervalla buraxılır (6-4-1)."
+ ],
+ "200": [
+  "Yolun təmas relsinin əks tərəfi ilə. Bir qayda olaraq qatarların hərəkət istiqamətinə qarşı istiqamətdə hərəkət etmək lazımdır.",
+  "Yolun təmas relsinin olduğu tərəfi ilə. Bir qayda olaraq qatarların hərəkət istiqamətinə qarşı istiqamətdə hərəkət etmək lazımdır.",
+  "Yolun təmas relsinin əks tərəfi ilə. Bir qayda olaraq qatarların hərəkət istiqaməti üzrə hərəkət etmək lazımdır.",
+  "Yolun təmas relsinin əks tərəfi ilə və yalnız qatar olmayanda yolun ortası. Bir qayda olaraq qatarların hərəkət istiqamətinə qarşı istiqamətdə hərəkət etmək lazımdır."
+ ],
+ "201": [
+  "Eskalatorun sürahisinə söykənmək, balüstradanın üstündə oturmaq, hərəkət istiqamətinə qarşı eskalatorun pilləsinə daxil olmaq.",
+  "Eskalatorun aşağı darağında dayanmaq, balüstradanın üstündə oturmaq, hərəkət istiqamətinə qarşı eskalatorun pilləsinə daxil olmaq.",
+  "Eskalatorun sürahisinə söykənmək, balüstradanın üstündə oturmaq, hərəkət istiqaməti üzrə eskalatorun pilləsinə daxil olmaq.",
+  "Eskalatorun sürahisinə söykənmək, sürahidən tutmaq, hərəkət istiqamətinə qarşı eskalatorun pilləsinə daxil olmaq."
+ ],
+ "202": [
+  "Bir ay müddətində stansiya növbətçisinin otağında saxlanılır.",
+  "Üç ay müddətində stansiya növbətçisinin otağında saxlanılır.",
+  "Bir ay müddətində stansiya rəisinin otağında saxlanılır.",
+  "On gün müddətində stansiya növbətçisinin otağında saxlanılır."
+ ],
+ "203": [
+  "Stansiya rəisi tərəfindən ləğv edilir.",
+  "Stansiya növbətçisi tərəfindən ləğv edilir.",
+  "Qatar dispetçeri tərəfindən ləğv edilir.",
+  "İşin rəhbəri tərəfindən ləğv edilir."
+ ],
+ "204": [
+  "Qatar dispetçerinin icazəsi ilə qonşu stansiyalarda qısaqapayıcılar qoşulduqdan sonra həyata keçirilir.",
+  "Qatar dispetçerinin icazəsi ilə həmin stansiyada qısaqapayıcılar qoşulduqdan sonra həyata keçirilir.",
+  "Stansiya rəisinin icazəsi ilə qonşu stansiyalarda qısaqapayıcılar qoşulduqdan sonra həyata keçirilir.",
+  "Qatar dispetçerinin icazəsi ilə qonşu stansiyalarda qırmızı işarələr qoyulduqdan sonra həyata keçirilir."
+ ],
+ "205": [
+  "Əgər ikinci xəbərdarlıq işarəsinə qədər işçilər tuneldən və yerüstü sahədən çıxa bilməyiblərsə, onda onlardan vəzifə cəhətcə böyüyü qatar dispetçerinə məlumat verməlidir.",
+  "Əgər ikinci xəbərdarlıq işarəsinə qədər işçilər tuneldən və yerüstü sahədən çıxa bilməyiblərsə, onda onlardan vəzifə cəhətcə böyüyü stansiya rəisinə məlumat verməlidir.",
+  "Əgər ikinci xəbərdarlıq işarəsinə qədər işçilər tuneldən və yerüstü sahədən çıxa bilməyiblərsə, onda onlardan yaşca böyüyü qatar dispetçerinə məlumat verməlidir.",
+  "Əgər ikinci xəbərdarlıq işarəsinə qədər işçilər tuneldən və yerüstü sahədən çıxa bilməyiblərsə, onda onlardan vəzifə cəhətcə böyüyü energetika dispetçerinə məlumat verməlidir."
+ ],
+ "206": [
+  "Giriş, ilkin, təkrar, növbədənkənar, təkmilləşdirmə.",
+  "Giriş, ilkin, təkrar, növbədənkənar, məqsədli.",
+  "Giriş, gündəlik, təkrar, növbədənkənar, təkmilləşdirmə.",
+  "Giriş, ilkin, təkrar, illik, təkmilləşdirmə."
+ ],
+ "207": [
+  "Fövqəladə hallarda vəsiqəni sonradan qeydiyyatdan keçirmək və tuneldən çıxanda işçilərə qaytarmaq üçün özündə saxlamaqla işçilər tunelə buraxılır.",
+  "Fövqəladə hallarda vəsiqəni sonradan qeydiyyatdan keçirmək və tuneldən çıxanda işçilərə qaytarmaq üçün stansiya rəisinə verməklə işçilər tunelə buraxılır.",
+  "Fövqəladə hallarda vəsiqəni əvvəlcədən qeydiyyatdan keçirmək və tuneldən çıxanda işçilərə qaytarmaq üçün özündə saxlamaqla işçilər tunelə buraxılır.",
+  "Fövqəladə hallarda vəsiqəni sonradan qeydiyyatdan keçirmək və tuneldən çıxanda stansiya rəisinə təhvil vermək üçün özündə saxlamaqla işçilər tunelə buraxılır."
+ ],
+ "208": [
+  "İkinci xəbərdarlıq işarəsi verildikdən sonra tunelə keçid kitabına əsasən stansiya növbətçisi işçilərin tuneldən və yerüstü sahələrdən çıxmasını yoxlamalı və yoxlamanın nəticəsini qatar dispetçerinə deməlidir.",
+  "Birinci xəbərdarlıq işarəsi verildikdən sonra tunelə keçid kitabına əsasən stansiya növbətçisi işçilərin tuneldən və yerüstü sahələrdən çıxmasını yoxlamalı və yoxlamanın nəticəsini qatar dispetçerinə deməlidir.",
+  "İkinci xəbərdarlıq işarəsi verildikdən sonra tunelə keçid kitabına əsasən işin rəhbəri işçilərin tuneldən və yerüstü sahələrdən çıxmasını yoxlamalı və yoxlamanın nəticəsini qatar dispetçerinə deməlidir.",
+  "İkinci xəbərdarlıq işarəsi verildikdən sonra tunelə keçid kitabına əsasən stansiya növbətçisi işçilərin tuneldən və yerüstü sahələrdən çıxmasını yoxlamalı və yoxlamanın nəticəsini stansiya rəisinə deməlidir."
+ ],
+ "209": [
+  "İşçilərin tuneldən vaxtında çıxmasına işin rəhbəri cavabdehdir.",
+  "İşçilərin tuneldən vaxtında çıxmasına stansiya növbətçisi cavabdehdir.",
+  "İşçilərin tuneldən vaxtında çıxmasına stansiya rəisi cavabdehdir.",
+  "İşçilərin tuneldən vaxtında çıxmasına qatar dispetçeri cavabdehdir."
+ ],
+ "210": [
+  "Vəsiqəsində “T” (Tunel) ştampı olan və stansiya növbətçisinin otağındakı tunelə keçid kitabında qeydiyyatdan keçən işçilərin ixtiyarı var.",
+  "Vəsiqəsində “Y” ştampı olan və stansiya növbətçisinin otağındakı tunelə keçid kitabında qeydiyyatdan keçən işçilərin ixtiyarı var.",
+  "Vəsiqəsində “T” (Tunel) ştampı olan və stansiya rəisinin otağındakı tunelə keçid kitabında qeydiyyatdan keçən işçilərin ixtiyarı var.",
+  "Vəsiqəsində “T” (Tunel) ştampı olan, lakin yalnız rəhbərin müşayiəti ilə və stansiya növbətçisinin otağındakı tunelə keçid kitabında qeydiyyatdan keçən işçilərin ixtiyarı var."
+ ],
+ "211": [
+  "İkinci xəbərdarlıq işarəsinə qədər stansiyaya çıxmalıdırlar.",
+  "Birinci xəbərdarlıq işarəsinə qədər stansiyaya çıxmalıdırlar.",
+  "Vaxt işarəsinə qədər stansiyaya çıxmalıdırlar.",
+  "Gərginlik verildikdən sonra 5 dəqiqə ərzində stansiyaya çıxmalıdırlar."
+ ],
+ "212": [
+  "Lazım gələrsə bu işə başqa xidmətlərin və metropolitenin mühafizəsi üzrə daxili işlər şöbəsinin işçiləri cəlb olunmalıdırlar.",
+  "Lazım gələrsə bu işə başqa xidmətlərin və Fövqəladə Hallar Nazirliyinin işçiləri cəlb olunmalıdırlar.",
+  "Lazım gələrsə bu işə yalnız hərəkət xidmətinin, o cümlədən metropolitenin mühafizəsi üzrə daxili işlər şöbəsinin işçiləri cəlb olunmalıdırlar.",
+  "Lazım gələrsə bu işə başqa xidmətlərin və metropolitenin mühafizəsi üzrə daxili işlər şöbəsinin işçiləri cəlb oluna bilməzlər."
+ ],
+ "213": [
+  "Qatar dispetçeri işçinin tuneldən və yerüstü sahədən çıxmaması barədə məlumat aldıqdan sonra stansiya növbətçilərinə iş və qəza işıqlarını yanılı saxlamağa göstəriş verməlidir.",
+  "Qatar dispetçeri işçinin tuneldən və yerüstü sahədən çıxmaması barədə məlumat aldıqdan sonra stansiya növbətçilərinə yalnız qəza işıqlarını yanılı saxlamağa göstəriş verməlidir.",
+  "Energetika dispetçeri işçinin tuneldən və yerüstü sahədən çıxmaması barədə məlumat aldıqdan sonra stansiya növbətçilərinə iş və qəza işıqlarını yanılı saxlamağa göstəriş verməlidir.",
+  "Qatar dispetçeri işçinin tuneldən və yerüstü sahədən çıxmaması barədə məlumat aldıqdan sonra işin rəhbərinə iş və qəza işıqlarını yanılı saxlamağa göstəriş verməlidir."
+ ]
+};
+window.EXTRA_Q.forEach(x=>{if(V[x.id])x.v=V[x.id]});
+})();
+
+;(function(){
+const V={
+ "214": [
+  "İkinci xəbərdarlıq işarəsi verildikdən sonra tunelə keçid kitabına əsasən stansiya növbətçisi işçilərin tuneldən və yerüstü sahələrdən çıxmasını yoxlamalı və yoxlamanın nəticəsini qatar dispetçerinə deməlidir.",
+  "Birinci xəbərdarlıq işarəsi verildikdən sonra tunelə keçid kitabına əsasən stansiya növbətçisi işçilərin tuneldən və yerüstü sahələrdən çıxmasını yoxlamalı və yoxlamanın nəticəsini qatar dispetçerinə deməlidir.",
+  "İkinci xəbərdarlıq işarəsi verildikdən sonra tunelə keçid kitabına əsasən stansiya növbətçisi işçilərin tuneldən və yerüstü sahələrdən çıxmasını yoxlamalı və yoxlamanın nəticəsini stansiya rəisinə deməlidir.",
+  "İkinci xəbərdarlıq işarəsi verildikdən sonra tunelə keçid kitabına əsasən işin rəhbəri işçilərin tuneldən və yerüstü sahələrdən çıxmasını yoxlamalı və yoxlamanın nəticəsini qatar dispetçerinə deməlidir."
+ ],
+ "215": [
+  "Qatar dispetçeri işçinin tuneldən və yerüstü sahədən çıxmaması barədə məlumat aldıqdan sonra həmin işçinin işlədiyi bölmənin məsul növbətçisini dərhal xəbərdar etməlidir.",
+  "Qatar dispetçeri işçinin tuneldən və yerüstü sahədən çıxmaması barədə məlumat aldıqdan sonra həmin işçinin işlədiyi bölmənin rəisini dərhal xəbərdar etməlidir.",
+  "Energetika dispetçeri işçinin tuneldən və yerüstü sahədən çıxmaması barədə məlumat aldıqdan sonra həmin işçinin işlədiyi bölmənin məsul növbətçisini dərhal xəbərdar etməlidir.",
+  "Qatar dispetçeri işçinin tuneldən və yerüstü sahədən çıxmaması barədə məlumat aldıqdan sonra həmin işçinin işlədiyi bölmənin məsul növbətçisini növbə sonunda xəbərdar etməlidir."
+ ],
+ "216": [
+  "Tuneldən çıxmayan işçilərin axtarışı qurtarana qədər hər iki yolla hərəkət edən qatarlara yazılı xəbərdarlıq verilməlidir.",
+  "Tuneldən çıxmayan işçilərin axtarışı qurtarana qədər yalnız bir yolla hərəkət edən qatarlara yazılı xəbərdarlıq verilməlidir.",
+  "Tuneldən çıxmayan işçilərin axtarışı qurtarana qədər hər iki yolla hərəkət edən qatarlara şifahi xəbərdarlıq verilməlidir.",
+  "Tuneldən çıxmayan işçilərin axtarışı başlayana qədər hər iki yolla hərəkət edən qatarlara yazılı xəbərdarlıq verilməlidir."
+ ],
+ "217": [
+  "Təmas relsində gərginliyin olub-olmamasını yoxlayarkən.",
+  "Təmas relsində gərginliyin miqdarını yoxlayarkən.",
+  "Hərəkət relsində gərginliyin olub-olmamasını yoxlayarkən.",
+  "Təmas relsində gərginliyin kəsilməsini həyata keçirərkən."
+ ],
+ "218": [
+  "Onun sazlığını yoxlamaq. Zahiri zədələnmənin olmamasına əmin olmaq lazımdır.",
+  "Onun inventar nömrəsini yoxlamaq. Zahiri zədələnmənin olmamasına əmin olmaq lazımdır.",
+  "Onun sazlığını yoxlamaq. Sınaq müddətinin başlanmamasına əmin olmaq lazımdır.",
+  "Onu quru əski ilə silmək. Zahiri zədələnmənin olmamasına əmin olmaq lazımdır."
+ ],
+ "219": [
+  "Qatar dispetçerinə məlumat verməlidir.",
+  "Energetika dispetçerinə məlumat verməlidir.",
+  "Stansiya rəisinə məlumat verməlidir.",
+  "Elektromexanika xidmətinə məlumat verməlidir."
+ ],
+ "220": [
+  "12 ayda 1 dəfə.",
+  "6 ayda 1 dəfə.",
+  "24 ayda 1 dəfə.",
+  "3 ayda 1 dəfə."
+ ],
+ "221": [
+  "Gərginlik göstəricisinin hər iki uclarını stansiya üzrə növbətçinin otağındakı işıqlanma şəbəkəsinin rozetkasına taxmaq lazımdır. Əgər gərginlik göstəricisi saz vəziyyətdədirsə, onun işarə lampası işıqlanmalıdır.",
+  "Gərginlik göstəricisinin bir ucunu stansiya üzrə növbətçinin otağındakı işıqlanma şəbəkəsinin rozetkasına taxmaq lazımdır. Əgər gərginlik göstəricisi saz vəziyyətdədirsə, onun işarə lampası işıqlanmalıdır.",
+  "Gərginlik göstəricisinin hər iki uclarını platformadakı işıqlanma şəbəkəsinin rozetkasına taxmaq lazımdır. Əgər gərginlik göstəricisi saz vəziyyətdədirsə, onun işarə lampası işıqlanmalıdır.",
+  "Gərginlik göstəricisinin hər iki uclarını stansiya üzrə növbətçinin otağındakı işıqlanma şəbəkəsinin rozetkasına taxmaq lazımdır. Əgər gərginlik göstəricisi saz vəziyyətdədirsə, onun işarə lampası sönülü qalmalıdır."
+ ],
+ "222": [
+  "Dielektrik əlcəklər geyinmək lazımdır.",
+  "Dielektrik qaloşlar geyinmək lazımdır.",
+  "Rezin xalça sərmək lazımdır.",
+  "Dielektrik əlcəklər və dielektrik qaloşlar geyinmək lazımdır."
+ ],
+ "223": [
+  "1. Tunelə kənar şəxslərin keçməsi; 2. Qatarların hərəkəti üçün təhlükə yarada biləcək kənar əşyaların yol üzərinə düşməsi; 3. Alışma, tüstüləmə və tuneli su basma; 4. Yolun, hərəkət qatarının, qurğularının, İMB, rabitə, enerji təchizatı, sanitariya texnikası və qatarların təhlükəsiz və müntəzəm hərəkəti üçün qorxu yarada biləcək digər qurğu və texniki vasitələrin nasazlığı; 5. Siyahıda nəzərdə tutulmayan hallarda qatar dispetçerinin göstərişi üzrə.",
+  "1. Tunelə kənar şəxslərin keçməsi; 2. Qatarların hərəkəti üçün təhlükə yarada biləcək kənar əşyaların yol üzərinə düşməsi; 3. Alışma, tüstüləmə və tuneli su basma; 4. Yolun, hərəkət qatarının, qurğularının, İMB, rabitə, enerji təchizatı, sanitariya texnikası və qatarların təhlükəsiz və müntəzəm hərəkəti üçün qorxu yarada biləcək digər qurğu və texniki vasitələrin nasazlığı; 5. Siyahıda nəzərdə tutulmayan hallarda stansiya rəisinin göstərişi üzrə.",
+  "1. Tunelə kənar şəxslərin keçməsi; 2. Qatarların hərəkəti üçün təhlükə yarada biləcək kənar əşyaların yol üzərinə düşməsi; 3. Alışma, tüstüləmə və tuneli havalandırmanın dayanması; 4. Yolun, hərəkət qatarının, qurğularının, İMB, rabitə, enerji təchizatı, sanitariya texnikası və qatarların təhlükəsiz və müntəzəm hərəkəti üçün qorxu yarada biləcək digər qurğu və texniki vasitələrin nasazlığı; 5. Siyahıda nəzərdə tutulmayan hallarda qatar dispetçerinin göstərişi üzrə.",
+  "1. Tunelə nəzarətçilərin keçməsi; 2. Qatarların hərəkəti üçün təhlükə yarada biləcək kənar əşyaların yol üzərinə düşməsi; 3. Alışma, tüstüləmə və tuneli su basma; 4. Yolun, hərəkət qatarının, qurğularının, İMB, rabitə, enerji təchizatı, sanitariya texnikası və qatarların təhlükəsiz və müntəzəm hərəkəti üçün qorxu yarada biləcək digər qurğu və texniki vasitələrin nasazlığı; 5. Siyahıda nəzərdə tutulmayan hallarda qatar dispetçerinin göstərişi üzrə."
+ ],
+ "224": [
+  "Qatarı uzunmüddətli gecə dayanmasına qoyduqdan sonra tunellərdən və yerüstü sahələrdən çıxmaq üçün elektrik qatarlarının maşinistinə və təlimatçı maşinistə tunelə və yerüstü sahələrə tək getməyə icazə verilir.",
+  "Qatarı qısamüddətli gündüz dayanmasına qoyduqdan sonra tunellərdən və yerüstü sahələrdən çıxmaq üçün elektrik qatarlarının maşinistinə və təlimatçı maşinistə tunelə və yerüstü sahələrə tək getməyə icazə verilir.",
+  "Qatarı uzunmüddətli gecə dayanmasına qoyduqdan sonra tunellərdən və yerüstü sahələrdən çıxmaq üçün elektrik qatarlarının maşinistinə və təlimatçı maşinistə tunelə və yerüstü sahələrə yalnız iki nəfər getməyə icazə verilir.",
+  "Qatarı uzunmüddətli gecə dayanmasına qoyduqdan sonra tunellərdən və yerüstü sahələrdən çıxmaq üçün elektrik qatarlarının maşinistinə və köməkçisinə tunelə və yerüstü sahələrə tək getməyə icazə verilir."
+ ],
+ "225": [
+  "Hərəkət ölçüləri saatda 30 cüt və bundan az olan vaxt.",
+  "Hərəkət ölçüləri saatda 20 cüt və bundan az olan vaxt.",
+  "Hərəkət ölçüləri saatda 40 cüt və bundan az olan vaxt.",
+  "Hərəkət ölçüləri saatda 30 cüt və bundan çox olan vaxt."
+ ],
+ "226": [
+  "Elektrik təhlükəsizliyi üzrə ixtisas qrupu verilməsi haqqında vəsiqəsi olmadan işə başlamaq.",
+  "Elektrik təhlükəsizliyi üzrə tibbi müayinə keçməsi haqqında vəsiqəsi olmadan işə başlamaq.",
+  "Yanğın təhlükəsizliyi üzrə ixtisas qrupu verilməsi haqqında vəsiqəsi olmadan işə başlamaq.",
+  "Elektrik təhlükəsizliyi üzrə ixtisas qrupu verilməsi haqqında arayışı olmadan işə başlamaq."
+ ],
+ "227": [
+  "Təlimatın tələblərinin pozulduğunu aşkar edərlərsə, pozuntunun aradan qaldırılması üçün tədbir görməli, pozuntunun nəticələri barədə həmin işçini (işçiləri) xəbərdar etməli, onların rəhbərlərinə ləngimədən məlumat verməlidirlər.",
+  "Təlimatın tələblərinin pozulduğunu aşkar edərlərsə, pozuntunun aradan qaldırılması üçün tədbir görməli, pozuntunun nəticələri barədə həmin işçini (işçiləri) xəbərdar etməli, qatar dispetçerinə ləngimədən məlumat verməlidirlər.",
+  "Təlimatın tələblərinin pozulduğunu aşkar edərlərsə, pozuntunun aradan qaldırılması üçün tədbir görməli, pozuntunun nəticələri barədə həmin işçini (işçiləri) xəbərdar etməli, onların rəhbərlərinə növbə sonunda məlumat verməlidirlər.",
+  "Təlimatın tələblərinin pozulduğunu aşkar edərlərsə, pozuntunun aradan qaldırılması üçün tədbir görməli, pozuntunun nəticələri barədə həmin işçini (işçiləri) işdən kənarlaşdırmalı, onların rəhbərlərinə ləngimədən məlumat verməlidirlər."
+ ],
+ "228": [
+  "1. Tunelə kənar şəxslərin keçməsi; 2. Qatarların hərəkəti üçün təhlükə yarada biləcək kənar əşyaların yol üzərinə düşməsi; 3. Alışma, tüstüləmə və tuneli su basma; 4. Yolun, hərəkət qatarının, qurğularının, İMB, rabitə, enerji təchizatı, sanitariya texnikası və qatarların təhlükəsiz və müntəzəm hərəkəti üçün qorxu yarada biləcək digər qurğu və texniki vasitələrin nasazlığı; 5. Siyahıda nəzərdə tutulmayan hallarda qatar dispetçerinin göstərişi üzrə.",
+  "1. Tunelə kənar şəxslərin keçməsi; 2. Qatarların hərəkəti üçün təhlükə yarada biləcək kənar əşyaların yol üzərinə düşməsi; 3. Alışma, tüstüləmə və tuneli su basma; 4. Yolun, hərəkət qatarının, qurğularının, İMB, rabitə, enerji təchizatı, sanitariya texnikası və qatarların təhlükəsiz və müntəzəm hərəkəti üçün qorxu yarada biləcək digər qurğu və texniki vasitələrin nasazlığı; 5. Siyahıda nəzərdə tutulmayan hallarda stansiya rəisinin göstərişi üzrə.",
+  "1. Tunelə kənar şəxslərin keçməsi; 2. Qatarların hərəkəti üçün təhlükə yarada biləcək kənar əşyaların yol üzərinə düşməsi; 3. Alışma, tüstüləmə və tuneli havalandırmanın dayanması; 4. Yolun, hərəkət qatarının, qurğularının, İMB, rabitə, enerji təchizatı, sanitariya texnikası və qatarların təhlükəsiz və müntəzəm hərəkəti üçün qorxu yarada biləcək digər qurğu və texniki vasitələrin nasazlığı; 5. Siyahıda nəzərdə tutulmayan hallarda qatar dispetçerinin göstərişi üzrə.",
+  "1. Tunelə nəzarətçilərin keçməsi; 2. Qatarların hərəkəti üçün təhlükə yarada biləcək kənar əşyaların yol üzərinə düşməsi; 3. Alışma, tüstüləmə və tuneli su basma; 4. Yolun, hərəkət qatarının, qurğularının, İMB, rabitə, enerji təchizatı, sanitariya texnikası və qatarların təhlükəsiz və müntəzəm hərəkəti üçün qorxu yarada biləcək digər qurğu və texniki vasitələrin nasazlığı; 5. Siyahıda nəzərdə tutulmayan hallarda qatar dispetçerinin göstərişi üzrə."
+ ],
+ "229": [
+  "Ştamplı buraxılış vəsiqəsi və naryad.",
+  "Ştamplı buraxılış vəsiqəsi və jurnal qeydi.",
+  "Ştampsız buraxılış vəsiqəsi və naryad.",
+  "Ştamplı buraxılış vəsiqəsi və stansiya rəisinin şifahi icazəsi."
+ ],
+ "230": [
+  "İldə bir dəfə.",
+  "İldə iki dəfə.",
+  "İki ildə bir dəfə.",
+  "Rübdə bir dəfə."
+ ],
+ "231": [
+  "İki nüsxə əməliyyat planı olmalıdır.",
+  "Bir nüsxə əməliyyat planı olmalıdır.",
+  "Üç nüsxə əməliyyat planı olmalıdır.",
+  "Dörd nüsxə əməliyyat planı olmalıdır."
+ ],
+ "232": [
+  "Bütün otaqların qapılarının üstündə təyinatına görə adları, sıra sayları, yanğın və partlayış kateqoriyalarından asılı olaraq istehsalat kateqoriyaları, zona və sinifləri təyin edilməli, qapılar qıfılla bağlanmalıdır.",
+  "Bütün otaqların qapılarının üstündə təyinatına görə adları, sıra sayları, yanğın və partlayış kateqoriyalarından asılı olaraq istehsalat kateqoriyaları, zona və sinifləri təyin edilməli, qapılar açıq saxlanmalıdır.",
+  "Bütün otaqların qapılarının üstündə təyinatına görə adları, sıra sayları, sahəsi və hündürlüyündən asılı olaraq istehsalat kateqoriyaları, zona və sinifləri təyin edilməli, qapılar qıfılla bağlanmalıdır.",
+  "Bütün otaqların qapılarının üstündə təyinatına görə adları, məsul şəxslərin ev ünvanları, yanğın və partlayış kateqoriyalarından asılı olaraq istehsalat kateqoriyaları, zona və sinifləri təyin edilməli, qapılar qıfılla bağlanmalıdır."
+ ],
+ "233": [
+  "Stansiya növbətçisi.",
+  "İşin rəhbəri.",
+  "Elektrik mexaniki.",
+  "Stansiya rəisi."
+ ],
+ "234": [
+  "İşçilərin tunelə və yerüstü sahələrə keçdiyi stansiyanın stansiya növbətçisi qatar dispetçerinə həmin işçilərin tuneldən və yerüstü sahələrdən çıxması barədə xəbər verməlidir.",
+  "İşçilərin tunelə və yerüstü sahələrə çıxdığı stansiyanın stansiya növbətçisi qatar dispetçerinə həmin işçilərin tuneldən və yerüstü sahələrdən çıxması barədə xəbər verməlidir.",
+  "İşçilərin tunelə və yerüstü sahələrə keçdiyi stansiyanın stansiya rəisi qatar dispetçerinə həmin işçilərin tuneldən və yerüstü sahələrdən çıxması barədə xəbər verməlidir.",
+  "İşçilərin tunelə və yerüstü sahələrə keçdiyi stansiyanın stansiya növbətçisi stansiya rəisinə həmin işçilərin tuneldən və yerüstü sahələrdən çıxması barədə xəbər verməlidir."
+ ],
+ "235": [
+  "Hərəkət xidmətinin işçiləri ancaq öz vəzifələri dairəsindəki işləri yerinə yetirməlidirlər. Rəhbərlik tərəfindən müvəqqəti olaraq işçiyə digər iş tapşırılarsa, işçi tapşırılan işə müvafiq təlimatlandırılmalıdır.",
+  "Hərəkət xidmətinin işçiləri ancaq öz vəzifələri dairəsindəki işləri yerinə yetirməlidirlər. Rəhbərlik tərəfindən müvəqqəti olaraq işçiyə digər iş tapşırılarsa, işçi tapşırılan işə təlimatlandırılmadan başlaya bilər.",
+  "Hərəkət xidmətinin işçiləri həm öz, həm də başqa vəzifələr dairəsindəki işləri yerinə yetirməlidirlər. Rəhbərlik tərəfindən müvəqqəti olaraq işçiyə digər iş tapşırılarsa, işçi tapşırılan işə müvafiq təlimatlandırılmalıdır.",
+  "Hərəkət xidmətinin işçiləri ancaq öz vəzifələri dairəsindəki işləri yerinə yetirməlidirlər. Rəhbərlik tərəfindən müvəqqəti olaraq işçiyə digər iş tapşırılarsa, işçi tapşırılan işə növbədənkənar imtahan verməlidir."
+ ],
+ "236": [
+  "24 ayda 1 dəfə.",
+  "12 ayda 1 dəfə.",
+  "6 ayda 1 dəfə.",
+  "36 ayda 1 dəfə."
+ ],
+ "237": [
+  "Təmas relsində gərginlik olan zaman baş stansiya yollarına düşmüş əşyaları qaldırmaq üçün. Sərnişin platformasının hüdudlarında yola düşmüş əşyaları qatar olmayan müddətdə izoləedici kəlbətin vasitəsi ilə götürməyə icazə verilir.",
+  "Təmas relsində gərginlik olan zaman park yollarına düşmüş əşyaları qaldırmaq üçün. Sərnişin platformasının hüdudlarında yola düşmüş əşyaları qatar olmayan müddətdə izoləedici kəlbətin vasitəsi ilə götürməyə icazə verilir.",
+  "Təmas relsində gərginlik olan zaman baş stansiya yollarına düşmüş əşyaları qaldırmaq üçün. Sərnişin platformasının hüdudlarında yola düşmüş əşyaları qatar dayanan müddətdə izoləedici kəlbətin vasitəsi ilə götürməyə icazə verilir.",
+  "Təmas relsində gərginlik olmayan zaman baş stansiya yollarına düşmüş əşyaları qaldırmaq üçün. Sərnişin platformasının hüdudlarında yola düşmüş əşyaları qatar olmayan müddətdə izoləedici kəlbətin vasitəsi ilə götürməyə icazə verilir."
+ ],
+ "238": [
+  "Tunelə keçidi daimi buraxılış vəsiqəsinə qatarların və təmas relsində cərəyan olan vaxt tunelə keçməyə ixtiyar verən ştampı olan metropolitenin müvafiq xidmətinin işçisi tərəfindən müşayiət olunur.",
+  "Tunelə keçidi daimi buraxılış vəsiqəsinə qatarların və təmas relsində cərəyan olan vaxt tunelə keçməyə ixtiyar verən ştampı olan metropolitenin mühafizə xidmətinin işçisi tərəfindən müşayiət olunur.",
+  "Tunelə keçidi daimi buraxılış vəsiqəsinə yalnız gecə, təmas relsində cərəyan olmayan vaxt tunelə keçməyə ixtiyar verən ştampı olan metropolitenin müvafiq xidmətinin işçisi tərəfindən müşayiət olunur.",
+  "Tunelə keçidi birdəfəlik buraxılış vəsiqəsinə qatarların və təmas relsində cərəyan olan vaxt tunelə keçməyə ixtiyar verən ştampı olan metropolitenin müvafiq xidmətinin işçisi tərəfindən müşayiət olunur."
+ ],
+ "239": [
+  "Tunelə keçidi daimi buraxılış vəsiqəsinə qatarların və təmas relsində cərəyan olan vaxt tunelə keçməyə ixtiyar verən ştampı olan metropolitenin müvafiq xidmətinin işçisi tərəfindən müşayiət olunan şəxslərin tunelə və yerüstü sahələrə keçid qaydalarının tələblərinə riayət etmələrinə nəzarət etməlidir.",
+  "Tunelə keçidi daimi buraxılış vəsiqəsinə qatarların və təmas relsində cərəyan olan vaxt tunelə keçməyə ixtiyar verən ştampı olan metropolitenin mühafizə xidmətinin işçisi tərəfindən müşayiət olunan şəxslərin tunelə və yerüstü sahələrə keçid qaydalarının tələblərinə riayət etmələrinə nəzarət etməlidir.",
+  "Tunelə keçidi birdəfəlik buraxılış vəsiqəsinə qatarların və təmas relsində cərəyan olan vaxt tunelə keçməyə ixtiyar verən ştampı olan metropolitenin müvafiq xidmətinin işçisi tərəfindən müşayiət olunan şəxslərin tunelə və yerüstü sahələrə keçid qaydalarının tələblərinə riayət etmələrinə nəzarət etməlidir.",
+  "Tunelə keçidi daimi buraxılış vəsiqəsinə qatarların və təmas relsində cərəyan olan vaxt tunelə keçməyə ixtiyar verən ştampı olan metropolitenin müvafiq xidmətinin işçisi tərəfindən müşayiət olunan şəxslərin tunelə və yerüstü sahələrə keçid qaydalarının tələblərinə riayət etmələrinə nəzarət etməyə borclu deyil, yalnız yolu göstərməlidir."
+ ],
+ "240": [
+  "Tuneldən və yerüstü sahələrdən çıxdıqdan sonra kənar təşkilatın işinə texniki nəzarət edən metropoliten işçisi və ya qrupun rəhbəri tunelə keçid kitabında tuneldən çıxan işçilərin soyadını qeyd etdirmək üçün stansiya növbətçisinin otağına gəlməlidir.",
+  "Tuneldən və yerüstü sahələrdən çıxdıqdan sonra kənar təşkilatın işinə texniki nəzarət edən metropoliten işçisi və ya qrupun rəhbəri tunelə keçid kitabında tuneldən çıxan işçilərin soyadını qeyd etdirmək üçün stansiya rəisinin otağına gəlməlidir.",
+  "Tunelə daxil olmazdan əvvəl kənar təşkilatın işinə texniki nəzarət edən metropoliten işçisi və ya qrupun rəhbəri tunelə keçid kitabında tuneldən çıxan işçilərin soyadını qeyd etdirmək üçün stansiya növbətçisinin otağına gəlməlidir.",
+  "Tuneldən və yerüstü sahələrdən çıxdıqdan sonra kənar təşkilatın işinə texniki nəzarət edən metropoliten işçisi və ya hər bir işçi ayrılıqda tunelə keçid kitabında tuneldən çıxan işçilərin soyadını qeyd etdirmək üçün stansiya növbətçisinin otağına gəlməlidir."
+ ],
+ "241": [
+  "Tunelə keçidi daimi buraxılış vəsiqəsinə qatarların və təmas relsində cərəyan olan vaxt tunelə keçməyə ixtiyar verən ştampı olan metropolitenin müvafiq xidmətinin işçisi tərəfindən müşayiət olunan şəxslərin əməyin mühafizəsi üzrə təlimatların tələblərinə riayət etmələrinə nəzarət etməlidir.",
+  "Tunelə keçidi daimi buraxılış vəsiqəsinə qatarların və təmas relsində cərəyan olan vaxt tunelə keçməyə ixtiyar verən ştampı olan metropolitenin mühafizə xidmətinin işçisi tərəfindən müşayiət olunan şəxslərin əməyin mühafizəsi üzrə təlimatların tələblərinə riayət etmələrinə nəzarət etməlidir.",
+  "Tunelə keçidi birdəfəlik buraxılış vəsiqəsinə qatarların və təmas relsində cərəyan olan vaxt tunelə keçməyə ixtiyar verən ştampı olan metropolitenin müvafiq xidmətinin işçisi tərəfindən müşayiət olunan şəxslərin əməyin mühafizəsi üzrə təlimatların tələblərinə riayət etmələrinə nəzarət etməlidir.",
+  "Tunelə keçidi daimi buraxılış vəsiqəsinə yalnız gecə, təmas relsində cərəyan olmayan vaxt tunelə keçməyə ixtiyar verən ştampı olan metropolitenin müvafiq xidmətinin işçisi tərəfindən müşayiət olunan şəxslərin əməyin mühafizəsi üzrə təlimatların tələblərinə riayət etmələrinə nəzarət etməlidir."
+ ],
+ "242": [
+  "Dispeçerin göstərişi metropolitenin elə bir işçisinin şifahi sifarişinə əsaslanmalıdır ki, o, vəzifəcə distansiya rəisinin müavinindən, təcili texniki yardım və ya bərpa xidmətinin böyük elektrik mexanikindən (böyük ustadan) kiçik olmasın və ya müvafiq xidmətin məsul növbətçisi olsun.",
+  "Dispeçerin göstərişi metropolitenin elə bir işçisinin şifahi sifarişinə əsaslanmalıdır ki, o, vəzifəcə stansiya rəisinin müavinindən, təcili texniki yardım və ya bərpa xidmətinin böyük elektrik mexanikindən (böyük ustadan) kiçik olmasın və ya müvafiq xidmətin məsul növbətçisi olsun.",
+  "Dispeçerin göstərişi metropolitenin elə bir işçisinin yazılı sifarişinə əsaslanmalıdır ki, o, vəzifəcə distansiya rəisinin müavinindən, təcili texniki yardım və ya bərpa xidmətinin böyük elektrik mexanikindən (böyük ustadan) kiçik olmasın və ya müvafiq xidmətin məsul növbətçisi olsun.",
+  "Dispeçerin göstərişi metropolitenin elə bir işçisinin şifahi sifarişinə əsaslanmalıdır ki, o, vəzifəcə distansiya rəisinin müavinindən, təcili texniki yardım və ya bərpa xidmətinin elektrik mexanikindən (ustadan) kiçik olmasın və ya müvafiq xidmətin məsul növbətçisi olsun."
+ ],
+ "243": [
+  "Həmin xidmətdə əməyin mühafizəsi üzrə mühəndis.",
+  "Həmin xidmətdə əməyin mühafizəsi üzrə texnik.",
+  "İş yerində stansiya rəisi.",
+  "Həmin xidmətin rəisi."
+ ],
+ "244": [
+  "İş yerində stansiya rəisi.",
+  "İş yerində stansiya növbətçisi.",
+  "Həmin xidmətdə əməyin mühafizəsi üzrə mühəndis.",
+  "İş yerində stansiya rəisinin müavini."
+ ],
+ "245": [
+  "Onlardan biri fasiləsiz olaraq qatarların hərəkətini müşahidə etməlidir.",
+  "Onlardan biri fasiləsiz olaraq alətlərin vəziyyətini müşahidə etməlidir.",
+  "Onlardan biri vaxtaşırı olaraq qatarların hərəkətini müşahidə etməlidir.",
+  "Onlardan biri fasiləsiz olaraq qatar dispetçeri ilə əlaqə saxlamalıdır."
+ ],
+ "246": [
+  "Əndazəsiz yerlərdə işçilərin olması qadağandır.",
+  "Əndazəsiz yerlərdə iki işçinin birlikdə olmasına icazə verilir.",
+  "Əndazəsiz yerlərdə yalnız işin rəhbəri dayana bilər.",
+  "Əndazəsiz yerlərdə yalnız siqnal jileti olan işçilər dayana bilər."
+ ],
+ "247": [
+  "Stansiya üzrə növbətçi təmas relsindən gərginliyin çıxarılması haqqında qatar dispeçerinin əmrini aldıqdan sonra yerinə yetirilməlidir.",
+  "Stansiya üzrə növbətçi təmas relsindən gərginliyin çıxarılması haqqında energetika dispeçerinin əmrini aldıqdan sonra yerinə yetirilməlidir.",
+  "Stansiya üzrə növbətçi təmas relsindən gərginliyin çıxarılması haqqında qatar dispeçerinin əmrini almazdan əvvəl yerinə yetirilməlidir.",
+  "Stansiya üzrə növbətçi təmas relsindən gərginliyin verilməsi haqqında qatar dispeçerinin əmrini aldıqdan sonra yerinə yetirilməlidir."
+ ],
+ "248": [
+  "Stansiya üzrə növbətçi.",
+  "Elektrik dispeçeri.",
+  "Elektrik mexaniki.",
+  "Stansiya rəisi."
+ ],
+ "249": [
+  "Elektrik dispeçeri həyata keçirir.",
+  "Qatar dispeçeri həyata keçirir.",
+  "Stansiya üzrə növbətçi həyata keçirir.",
+  "Elektrik mexaniki həyata keçirir."
+ ],
+ "250": [
+  "Belə xətlərdə stansiya üzrə növbətçi yalnız elektrik dispeçerinin xüsusi göstərişi əsasında qısaqapayıcıları qoşub aça bilər, daşınan torpaqlayıcı-qısaqapayıcıları quraşdırıb çıxara bilər.",
+  "Belə xətlərdə stansiya üzrə növbətçi yalnız qatar dispeçerinin xüsusi göstərişi əsasında qısaqapayıcıları qoşub aça bilər, daşınan torpaqlayıcı-qısaqapayıcıları quraşdırıb çıxara bilər.",
+  "Belə xətlərdə stansiya üzrə növbətçi yalnız elektrik dispeçerinin ümumi qrafik əsasında qısaqapayıcıları qoşub aça bilər, daşınan torpaqlayıcı-qısaqapayıcıları quraşdırıb çıxara bilər.",
+  "Belə xətlərdə stansiya rəisi yalnız elektrik dispeçerinin xüsusi göstərişi əsasında qısaqapayıcıları qoşub aça bilər, daşınan torpaqlayıcı-qısaqapayıcıları quraşdırıb çıxara bilər."
+ ],
+ "251": [
+  "Əgər avadanlığa xidmət və təmir işləri və ya quraşdırma işləri 1,3 m-dən artıq hündürlükdə yerinə yetirilərsə, mühafizə kəmərindən istifadə edilməlidir.",
+  "Əgər avadanlığa xidmət və təmir işləri və ya quraşdırma işləri 1,5 m-dən artıq hündürlükdə yerinə yetirilərsə, mühafizə kəmərindən istifadə edilməlidir.",
+  "Əgər avadanlığa xidmət və təmir işləri və ya quraşdırma işləri 1,8 m-dən artıq hündürlükdə yerinə yetirilərsə, mühafizə kəmərindən istifadə edilməlidir.",
+  "Əgər avadanlığa xidmət və təmir işləri və ya quraşdırma işləri 2 m-dən artıq hündürlükdə yerinə yetirilərsə, mühafizə kəmərindən istifadə edilməlidir."
+ ],
+ "252": [
+  "Hər gün metropoliten ərazisindən daşınıb aparılmalıdır.",
+  "Üç gündən bir metropoliten ərazisindən daşınıb aparılmalıdır.",
+  "Həftədə bir dəfə metropoliten ərazisindən daşınıb aparılmalıdır.",
+  "Hər növbədən bir metropoliten ərazisindən daşınıb aparılmalıdır."
+ ],
+ "253": [
+  "Yanğın, alışma və tüstülənmə aşkar etmiş hər bir metropoliten işçisinin vəzifəsidir 101 telefonu ilə şəhərin yanğından mühafizə xidmətinə təcili məlumat vermək. Telefon 10-38 ilə qatar dispetçerinə və 11-11 ilə mühafizə və yanğın təhlükəsizliyi xidmətinə məlumat verməlidir (SOS).",
+  "Yanğın, alışma və tüstülənmə aşkar etmiş hər bir metropoliten işçisinin vəzifəsidir 101 telefonu ilə şəhərin yanğından mühafizə xidmətinə təcili məlumat vermək. Telefon 11-11 ilə qatar dispetçerinə və 10-38 ilə mühafizə və yanğın təhlükəsizliyi xidmətinə məlumat verməlidir (SOS).",
+  "Yanğın, alışma və tüstülənmə aşkar etmiş hər bir metropoliten işçisinin vəzifəsidir 102 telefonu ilə şəhərin yanğından mühafizə xidmətinə təcili məlumat vermək. Telefon 10-38 ilə qatar dispetçerinə və 11-11 ilə mühafizə və yanğın təhlükəsizliyi xidmətinə məlumat verməlidir (SOS).",
+  "Yanğın, alışma və tüstülənmə aşkar etmiş hər bir metropoliten işçisinin vəzifəsidir 101 telefonu ilə şəhərin yanğından mühafizə xidmətinə təcili məlumat vermək. Telefon 10-83 ilə qatar dispetçerinə və 11-11 ilə mühafizə və yanğın təhlükəsizliyi xidmətinə məlumat verməlidir (SOS)."
+ ]
+};
+window.EXTRA_Q.forEach(x=>{if(V[x.id])x.v=V[x.id]});
+})();
