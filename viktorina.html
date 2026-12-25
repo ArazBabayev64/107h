@@ -66,9 +66,9 @@ const B=[
 const mix=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
 
 function normalizeCat(rawCat, fallback){
-  const c=(rawCat||fallback||"Ümumi").trim();
+  const c=String(rawCat||fallback||"Ümumi").trim();
   const u=c.toLocaleUpperCase("az");
-  if(u.startsWith("TUNELƏ KEÇİD"))return"Tunelə keçid";
+  if(u.startsWith("TUNEL"))return"Tunelə keçid";
   if(u.startsWith("İŞARƏVERMƏ"))return"İşarəvermə";
   if(u==="TİQ")return"Tiq";
   if(u.startsWith("MANEVR"))return"Manevr";
@@ -77,24 +77,33 @@ function normalizeCat(rawCat, fallback){
 
 function buildQuizPool(){
   const raw=[];
+  const elektrikRaw = Array.isArray(window.elektrik_q)
+    ? window.elektrik_q
+    : (Array.isArray(window.Window?.elektrik_q) ? window.Window.elektrik_q : []);
+
+  const tunelRaw = [
+    window.TUNEL_Q,
+    window.TUNEL_SUALLARI,
+    window.TUNEL_DATA,
+    window.EXTRA_Q
+  ].find(Array.isArray) || [];
+
   const extraLists=[
     {arr:window.IT_Q,cat:"İşarəvermə"},
-    {arr:window.EXTRA_Q,cat:"Tunelə keçid"},
-    {arr:window.TUNEL_Q,cat:"Tunelə keçid"},
+    {arr:tunelRaw,cat:"Tunelə keçid"},
+    {arr:window.EXTRA_Q && window.EXTRA_Q !== tunelRaw ? window.EXTRA_Q : null,cat:"Tunelə keçid"},
     {arr:window.TIQ_Q,cat:"Tiq"},
     {arr:window.MANEVR_Q,cat:"Manevr"},
     {arr:window.ISTIFADE_Q,cat:"Ümumi"},
     {arr:window.HSPN_Q,cat:"Ümumi"},
     {arr:window.ABMN_Q,cat:"Ümumi"},
     {
-      arr:Array.isArray(window.elektrik_q)
-        ? window.elektrik_q.map(item=>({
-            cat:"Elektrik təhlükəsizliyi",
-            q:String(item?.sual ?? ""),
-            a:String(item?.cavab ?? ""),
-            v:item?.v
-          }))
-        : [],
+      arr:elektrikRaw.map(item=>({
+        cat:"Elektrik təhlükəsizliyi",
+        q:String(item?.sual ?? item?.q ?? item?.s ?? ""),
+        a:String(item?.cavab ?? item?.a ?? (Array.isArray(item?.v)?item.v[0]:"") ?? ""),
+        v:item?.v
+      })),
       cat:"Elektrik təhlükəsizliyi"
     }
   ];
@@ -105,10 +114,10 @@ function buildQuizPool(){
     arr.forEach(item=>{
       if(!item)return;
       const cat=normalizeCat(item.cat||item.k,fallbackCat);
-      const q=(item.q||item.s||"").trim();
-      const a=(item.a||(Array.isArray(item.v)?item.v[0]:"")||"").trim();
+      const q=String(item.q||item.s||item.sual||"").trim();
+      const a=String(item.a||item.cavab||(Array.isArray(item.v)?item.v[0]:"")||"").trim();
       if(!q||!a)return;
-      const key=`${cat}|${q}`;
+      const key=`${cat}|${q}|${a}`;
       if(seen.has(key))return;
       seen.add(key);
       raw.push({k:cat,s:q,ans:a,fixedOpts:Array.isArray(item.v)&&item.v.length>=2?item.v:null});
@@ -119,10 +128,10 @@ function buildQuizPool(){
     window.Q.forEach(item=>{
       if(!item)return;
       const cat=normalizeCat(item.cat||item.k,"Ümumi");
-      const q=(item.q||item.s||"").trim();
-      const a=(item.a||(Array.isArray(item.v)?item.v[0]:"")||"").trim();
+      const q=String(item.q||item.s||item.sual||"").trim();
+      const a=String(item.a||item.cavab||(Array.isArray(item.v)?item.v[0]:"")||"").trim();
       if(!q||!a)return;
-      const key=`${cat}|${q}`;
+      const key=`${cat}|${q}|${a}`;
       if(seen.has(key))return;
       seen.add(key);
       raw.push({k:cat,s:q,ans:a,fixedOpts:Array.isArray(item.v)&&item.v.length>=2?item.v:null});
@@ -130,7 +139,7 @@ function buildQuizPool(){
   }
 
   B.forEach(r=>{
-    const q=r[1].trim(),ans=r[2].trim(),key=`${SECTION_TITLE}|${q}`;
+    const q=r[1].trim(),ans=r[2].trim(),key=`${SECTION_TITLE}|${q}|${ans}`;
     if(seen.has(key))return;
     seen.add(key);
     raw.push({k:SECTION_TITLE,s:q,ans,fixedOpts:r.slice(2)});
@@ -150,6 +159,7 @@ function buildQuizPool(){
 }
 
 const Q=buildQuizPool();
+const tunelCount=Q.filter(x=>x.k==="Tunelə keçid").length;
 const cats=["Hamısı",...Array.from(new Set(Q.map(x=>x.k)))];
 const low=s=>s.toLocaleLowerCase("az");
 const load=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))??d}catch(e){return d}};
@@ -186,6 +196,9 @@ function menu(){
   const c=el("div","card"),top=el("div","stat",null,c);el("h2","","Viktorina rejimini seçin",top);
   btn("",snd?"🔊 Səs: ON":"🔇 Səs: OFF",()=>{snd=!snd;save("snd",snd);beep(660,880,1100);render()},top);
   el("p","soft","3 can (♥), kombo bonusu, 3 kömək və səs effektləri",c);
+  if(tunelCount===0){
+    el("p","soft","Qeyd: data-tunel.js-dən Tunelə keçid sualı oxunmadı (massiv adını və keş versiyasını yoxlayın).",c);
+  }
   const two=el("div","two",null,c),a=el("div","box",null,two),b=el("div","box",null,two);
   el("div","soft","Rekord (Best Score)",a);el("div","big",best+" xal",a);el("div","soft","Cari Rütbə",b);el("div","rank",rank(),b);
   if(total<50)el("div","soft",`${RANKS[(total/10|0)+1]}: ${10-total%10} düzgün cavab qalıb`,b);
