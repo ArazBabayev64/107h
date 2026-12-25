@@ -248,43 +248,64 @@ const size=d=>{
 $("minus").onclick=()=>size(-2);
 $("plus").onclick=()=>size(2);
 
+function normalizeCat(rawCat, fallback){
+    const c=String(rawCat||fallback||"Ümumi").trim();
+    const u=c.toLocaleUpperCase("az");
+    if(u.startsWith("TUNEL"))return"Tunelə keçid";
+    if(u.startsWith("İŞARƏVERMƏ"))return"İşarəvermə";
+    if(u==="TİQ")return"Tiq";
+    if(u.startsWith("MANEVR"))return"Manevr";
+    return c;
+}
+
 const elektrikRaw = Array.isArray(window.elektrik_q)
     ? window.elektrik_q
     : (Array.isArray(window.Window?.elektrik_q) ? window.Window.elektrik_q : []);
 
-const ALL_SOURCES=[
-    window.IT_Q,
-    window.EXTRA_Q,
+const tunelRaw = [
     window.TUNEL_Q,
-    window.TIQ_Q,
-    window.MANEVR_Q,
-    window.ISTIFADE_Q,
-    window.HSPN_Q,
-    window.ABMN_Q,
-    elektrikRaw.map(item=>({
-        cat:"Elektrik təhlükəsizliyi",
-        q:item?.sual ?? item?.q,
-        a:item?.cavab ?? item?.a ?? (Array.isArray(item?.v)?item.v[0]:"")
-    }))
+    window.TUNEL_SUALLARI,
+    window.TUNEL_DATA,
+    window.EXTRA_Q
+].find(Array.isArray) || [];
+
+const ALL_SOURCES=[
+    {arr:window.IT_Q, fallbackCat:"İşarəvermə", tag:"it"},
+    {arr:tunelRaw, fallbackCat:"Tunelə keçid", tag:"tunel"},
+    {arr:window.EXTRA_Q && window.EXTRA_Q !== tunelRaw ? window.EXTRA_Q : null, fallbackCat:"Tunelə keçid", tag:"extra"},
+    {arr:window.TIQ_Q, fallbackCat:"Tiq", tag:"tiq"},
+    {arr:window.MANEVR_Q, fallbackCat:"Manevr", tag:"manevr"},
+    {arr:window.ISTIFADE_Q, fallbackCat:"Ümumi", tag:"istifade"},
+    {arr:window.HSPN_Q, fallbackCat:"Ümumi", tag:"hspn"},
+    {arr:window.ABMN_Q, fallbackCat:"Ümumi", tag:"abmn"},
+    {
+        arr:elektrikRaw.map(item=>({
+            cat:"Elektrik təhlükəsizliyi",
+            q:item?.sual ?? item?.q ?? item?.s,
+            a:item?.cavab ?? item?.a ?? (Array.isArray(item?.v)?item.v[0]:"")
+        })),
+        fallbackCat:"Elektrik təhlükəsizliyi",
+        tag:"elektrik"
+    }
 ];
 
 function normalizePool(){
     const seen=new Set();
     const out=[];
 
-    ALL_SOURCES.forEach((arr,sIdx)=>{
+    ALL_SOURCES.forEach(({arr,fallbackCat,tag},sIdx)=>{
         if(!Array.isArray(arr))return;
         arr.forEach((item,idx)=>{
             if(!item)return;
-            const cat=(item.cat||item.k||"Ümumi").trim();
-            const q=(item.q||item.s||"").trim();
-            const a=(item.a||(Array.isArray(item.v)?item.v[0]:"")||"").trim();
+            const cat=normalizeCat(item.cat||item.k,fallbackCat);
+            const q=String(item.q||item.s||item.sual||"").trim();
+            const a=String(item.a||item.cavab||(Array.isArray(item.v)?item.v[0]:"")||"").trim();
             if(!q||!a)return;
-            const key=`${cat}|${q}`;
+            const key=`${cat}|${q}|${a}`;
             if(seen.has(key))return;
             seen.add(key);
             out.push({
-                id:`${sIdx+1}-${item.id??(idx+1)}`,
+                id:`${tag}-${item.id??(idx+1)}-${sIdx}`,
                 cat,
                 q,
                 a
@@ -292,10 +313,30 @@ function normalizePool(){
         });
     });
 
+    if(Array.isArray(window.Q)){
+        window.Q.forEach((item,idx)=>{
+            if(!item)return;
+            const cat=normalizeCat(item.cat||item.k,"Ümumi");
+            const q=String(item.q||item.s||item.sual||"").trim();
+            const a=String(item.a||item.cavab||(Array.isArray(item.v)?item.v[0]:"")||"").trim();
+            if(!q||!a)return;
+            const key=`${cat}|${q}|${a}`;
+            if(seen.has(key))return;
+            seen.add(key);
+            out.push({
+                id:`q-${item.id??(idx+1)}`,
+                cat,
+                q,
+                a
+            });
+        });
+    }
+
     return out;
 }
 
 const Q=normalizePool();
+const tunelCount=Q.filter(x=>x.cat==="Tunelə keçid").length;
 const cats=["Hamısı",...Array.from(new Set(Q.map(x=>x.cat)))];
 const low=s=>s.toLocaleLowerCase("az");
 
@@ -322,7 +363,10 @@ function list(){
         );
     });
 
-    el("p","soft",`Tapılan suallar: ${rows.length}. Sualın üstünə toxunun, düzgün cavab açılsın.`);
+    const infoText = tunelCount > 0
+        ? `Tapılan suallar: ${rows.length}. Sualın üstünə toxunun, düzgün cavab açılsın.`
+        : `Tapılan suallar: ${rows.length}. Qeyd: data-tunel.js-dən Tunelə keçid sualı oxunmadı (massiv adını və keş versiyasını yoxlayın).`;
+    el("p","soft",infoText);
 
     if(!rows.length){
         el("p","soft","Heç nə tapılmadı. Başqa söz və ya bölmə seçin.");
