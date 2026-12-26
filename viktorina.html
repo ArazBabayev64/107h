@@ -68,7 +68,7 @@ const mix=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)
 function normalizeCat(rawCat, fallback){
   const c=String(rawCat||fallback||"Ümumi").trim();
   const u=c.toLocaleUpperCase("az");
-  if(u.startsWith("TUNEL"))return"Tunelə keçid";
+  if(u.startsWith("TUNEL"))return"Tunelə Keçid";
   if(u.startsWith("İŞARƏVERMƏ"))return"İşarəvermə";
   if(u==="TİQ")return"Tiq";
   if(u.startsWith("MANEVR"))return"Manevr";
@@ -90,8 +90,8 @@ function buildQuizPool(){
 
   const extraLists=[
     {arr:window.IT_Q,cat:"İşarəvermə"},
-    {arr:tunelRaw,cat:"Tunelə keçid"},
-    {arr:window.EXTRA_Q && window.EXTRA_Q !== tunelRaw ? window.EXTRA_Q : null,cat:"Tunelə keçid"},
+    {arr:tunelRaw,cat:"Tunelə Keçid"},
+    {arr:window.EXTRA_Q && window.EXTRA_Q !== tunelRaw ? window.EXTRA_Q : null,cat:"Tunelə Keçid"},
     {arr:window.TIQ_Q,cat:"Tiq"},
     {arr:window.MANEVR_Q,cat:"Manevr"},
     {arr:window.ISTIFADE_Q,cat:"Ümumi"},
@@ -99,12 +99,12 @@ function buildQuizPool(){
     {arr:window.ABMN_Q,cat:"Ümumi"},
     {
       arr:elektrikRaw.map(item=>({
-        cat:"Elektrik təhlükəsizliyi",
+        cat:"Elektrik Təhlükəsizliyi",
         q:String(item?.sual ?? item?.q ?? item?.s ?? ""),
         a:String(item?.cavab ?? item?.a ?? (Array.isArray(item?.v)?item.v[0]:"") ?? ""),
         v:item?.v
       })),
-      cat:"Elektrik təhlükəsizliyi"
+      cat:"Elektrik Təhlükəsizliyi"
     }
   ];
   const seen=new Set();
