@@ -280,7 +280,7 @@ $("plus").onclick=()=>size(2);
 function normalizeCat(rawCat, fallback){
     const c=String(rawCat||fallback||"Ümumi").trim();
     const u=c.toLocaleUpperCase("az");
-    if(u.startsWith("TUNEL"))return"Tunelə keçid";
+    if(u.startsWith("TUNEL"))return"Tunelə Keçid";
     if(u.startsWith("İŞARƏVERMƏ"))return"İşarəvermə";
     if(u==="TİQ")return"Tiq";
     if(u.startsWith("MANEVR"))return"Manevr";
@@ -301,7 +301,7 @@ const tunelRaw = [
 const ALL_SOURCES=[
     {arr:window.IT_Q, fallbackCat:"İşarəvermə", tag:"it"},
     {arr:tunelRaw, fallbackCat:"Tunelə Keçid", tag:"tunel"},
-    {arr:window.EXTRA_Q && window.EXTRA_Q !== tunelRaw ? window.EXTRA_Q : null, fallbackCat:"Tunelə keçid", tag:"extra"},
+    {arr:window.EXTRA_Q && window.EXTRA_Q !== tunelRaw ? window.EXTRA_Q : null, fallbackCat:"Tunelə Keçid", tag:"extra"},
     {arr:window.TIQ_Q, fallbackCat:"Tiq", tag:"tiq"},
     {arr:window.MANEVR_Q, fallbackCat:"Manevr", tag:"manevr"},
     {arr:window.ISTIFADE_Q, fallbackCat:"Ümumi", tag:"istifade"},
@@ -365,7 +365,7 @@ function normalizePool(){
 }
 
 const Q=normalizePool();
-const tunelCount=Q.filter(x=>x.cat==="Tunelə keçid").length;
+const tunelCount=Q.filter(x=>x.cat==="Tunelə Keçid").length;
 const cats=["Hamısı",...Array.from(new Set(Q.map(x=>x.cat)))];
 const low=s=>s.toLocaleLowerCase("az");
 
