@@ -271,7 +271,7 @@ const tunelRaw = [
 
 const ALL_SOURCES=[
     {arr:window.IT_Q, fallbackCat:"İşarəvermə", tag:"it"},
-    {arr:tunelRaw, fallbackCat:"Tunelə keçid", tag:"tunel"},
+    {arr:tunelRaw, fallbackCat:"Tunelə Keçid", tag:"tunel"},
     {arr:window.EXTRA_Q && window.EXTRA_Q !== tunelRaw ? window.EXTRA_Q : null, fallbackCat:"Tunelə keçid", tag:"extra"},
     {arr:window.TIQ_Q, fallbackCat:"Tiq", tag:"tiq"},
     {arr:window.MANEVR_Q, fallbackCat:"Manevr", tag:"manevr"},
@@ -280,11 +280,11 @@ const ALL_SOURCES=[
     {arr:window.ABMN_Q, fallbackCat:"Ümumi", tag:"abmn"},
     {
         arr:elektrikRaw.map(item=>({
-            cat:"Elektrik təhlükəsizliyi",
+            cat:"Elektrik Təhlükəsizliyi",
             q:item?.sual ?? item?.q ?? item?.s,
             a:item?.cavab ?? item?.a ?? (Array.isArray(item?.v)?item.v[0]:"")
         })),
-        fallbackCat:"Elektrik təhlükəsizliyi",
+        fallbackCat:"Elektrik Təhlükəsizliyi",
         tag:"elektrik"
     }
 ];
