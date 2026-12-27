@@ -5,13 +5,14 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Mövzular</title>
 <style>
-:root{--bg:#0f172a;--card:#1e293b;--line:#475569;--text:#f8fafc;--soft:#94a3b8;--acc:#f97316;--num:#f87171;--fs:13px;color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+:root{--bg:#0f172a;--card:#1e293b;--line:#475569;--text:#f8fafc;--soft:#94a3b8;--acc:#f97316;--num:#f87171;--fs:13px;color-scheme:dark}
 *{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--text);font:var(--fs)/1.45 Roboto,system-ui,sans-serif}
+html{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+body{margin:0;background:var(--bg);color:var(--text);font:var(--fs)/1.45 Roboto,system-ui,sans-serif;min-height:100vh;display:flex;flex-direction:column}
 header{padding:20px 16px 16px;border-bottom:4px solid var(--acc);position:sticky;top:0;z-index:30;background:var(--bg)}
 .wrap{max-width:700px;margin:0 auto;width:100%}
 h1{font-size:1.6em;font-weight:500;margin:0 0 14px}
-main{padding:20px 16px 32px;max-width:700px;margin:auto}
+main{flex:1;padding:20px 16px 32px;max-width:700px;width:100%;margin:0 auto}
 .row{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px}
 button,input{font:inherit;color:inherit}
 button{background:none;border:1.5px solid var(--line);border-radius:30px;padding:10px 15px;cursor:pointer}
@@ -276,5 +277,6 @@ function render() {
 $("find").oninput = render;
 render();
 </script>
+<script src="./footer.js"></script>
 </body>
 </html>
