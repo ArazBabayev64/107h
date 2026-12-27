@@ -1,4 +1,4 @@
-const CACHE_NAME = "hsmm-v34";
+const CACHE_NAME = "hsmm-v35";
 const ASSETS = [
   "./",
   "./index.html",
@@ -19,7 +19,8 @@ const ASSETS = [
   "./data-topics.js",
   "./manifest.json",
   "./icons/icon-192.png",
-  "./icons/icon-512.png"
+  "./icons/icon-512.png",
+  "./icons/metro-logo-sheffaf.png"
 ];
 
 self.addEventListener("install", e => {
