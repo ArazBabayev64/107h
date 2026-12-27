@@ -159,7 +159,7 @@ function buildQuizPool(){
 }
 
 const Q=buildQuizPool();
-const tunelCount=Q.filter(x=>x.k==="Tunelə keçid").length;
+const tunelCount=Q.filter(x=>x.k==="Tunelə Keçid").length;
 const cats=["Hamısı",...Array.from(new Set(Q.map(x=>x.k)))];
 const low=s=>s.toLocaleLowerCase("az");
 const load=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))??d}catch(e){return d}};
