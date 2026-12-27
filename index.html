@@ -57,58 +57,10 @@ main{flex:1;padding:20px 16px 32px;width:100%}
     </div>
     <div class="foot">
       <span>Hazırlayan: Araz Babayev (Avtovağzal st.)</span>
-      <span id="qCount">"Bakı Metropoliteni" QSC</span>
     </div>
   </div>
 </main>
-<script src="./data-it.js"></script>
-<script src="./data-tunel.js"></script>
-<script src="./data-tiq.js"></script>
-<script src="./data-manevr.js"></script>
-<script src="./data-istifade.js"></script>
-<script src="./data-hspn.js"></script>
-<script src="./data-abmn.js"></script>
-<script src="./data-elektrik.js"></script>
 <script>
-const elektrikList = Array.isArray(window.elektrik_q)
-  ? window.elektrik_q
-  : (Array.isArray(window.Window?.elektrik_q) ? window.Window.elektrik_q : []);
-
-const sources = [
-  window.Q,
-  window.IT_Q,
-  window.EXTRA_Q,
-  window.TUNEL_Q,
-  window.TIQ_Q,
-  window.MANEVR_Q,
-  window.ISTIFADE_Q,
-  window.HSPN_Q,
-  window.ABMN_Q,
-  elektrikList
-];
-
-const seen = new Set();
-let totalQ = 0;
-
-sources.forEach(arr => {
-  if (!Array.isArray(arr)) return;
-  arr.forEach(item => {
-    if (!item) return;
-    const cat = String(item.cat || item.k || "Elektrik").trim();
-    const q = String(item.q || item.s || item.sual || "").trim();
-    if (!q) return;
-    const key = `${cat}|${q}`;
-    if (!seen.has(key)) {
-      seen.add(key);
-      totalQ++;
-    }
-  });
-});
-
-if (totalQ > 0) {
-  document.getElementById("qCount").textContent = `${totalQ} test sualı · Bakı Metropoliteni QSC`;
-}
-
 if ("serviceWorker" in navigator) {
   navigator.serviceWorker.register("./service-worker.js").catch(() => {});
 }
