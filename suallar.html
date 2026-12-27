@@ -31,7 +31,10 @@ body{
     margin:0;
     background:var(--bg);
     color:var(--text);
-    font:var(--fs)/1.45 Roboto,system-ui,sans-serif
+    font:var(--fs)/1.45 Roboto,system-ui,sans-serif;
+    min-height:100vh;
+    display:flex;
+    flex-direction:column
 }
 
 header{
@@ -56,9 +59,11 @@ h1{
 }
 
 main{
+    flex:1;
     padding:20px 16px 32px;
     max-width:700px;
-    margin:auto
+    width:100%;
+    margin:0 auto
 }
 
 .row{
@@ -442,5 +447,6 @@ $("find").oninput=()=>{pg=0;render();};
 render();
 </script>
 
+<script src="./footer.js"></script>
 </body>
 </html>
