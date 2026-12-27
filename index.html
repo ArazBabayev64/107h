@@ -11,10 +11,11 @@
 *{box-sizing:border-box}
 html{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
 body{margin:0;background:var(--bg);color:var(--text);font:var(--fs)/1.45 Roboto,system-ui,sans-serif;min-height:100vh;display:flex;flex-direction:column}
-header{padding:20px 16px 16px;border-bottom:4px solid var(--acc);background:var(--bg)}
+header{padding:20px 16px 18px;border-bottom:4px solid var(--acc);background:var(--bg)}
+header .wrap{display:flex;align-items:center;gap:14px}
 .wrap{max-width:700px;margin:0 auto;width:100%}
-h1{font-size:1.6em;font-weight:500;margin:0 0 8px}
-.sub{color:var(--soft);margin:0;font-size:.92em}
+.logo{width:72px;height:auto;flex:none}
+h1{font-size:1.45em;line-height:1.25;font-weight:500;margin:0}
 main{flex:1;padding:20px 16px 32px;width:100%}
 .grid{display:grid;gap:12px}
 .tile{display:block;text-decoration:none;color:inherit;background:var(--card);border-left:5px solid var(--acc);border-radius:18px;padding:18px;border-top:1px solid var(--line);border-right:1px solid var(--line);border-bottom:1px solid var(--line)}
@@ -26,8 +27,8 @@ main{flex:1;padding:20px 16px 32px;width:100%}
 <body>
 <header>
   <div class="wrap">
-    <h1>Avtovağzal st. A. Babayev</h1>
-    <p class="sub">Suallar | Viktorina | Mövzular | Xəritə | Haqqımızda</p>
+    <img class="logo" src="./icons/metro-logo-sheffaf.png" alt="Metro loqosu">
+    <h1>"Bakı Metropoliteni" QSC</h1>
   </div>
 </header>
 <main>
