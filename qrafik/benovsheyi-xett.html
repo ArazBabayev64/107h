@@ -1,0 +1,5 @@
+<!doctype html><html lang="az"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Bənövşəyi xətt qrafiki</title>
+<link rel="stylesheet" href="./style.css"></head><body>
+<header class="mh"><div><div class="mt"><img src="../icons/metro-logo-sheffaf.png" alt="Metro loqosu">"Bakı Metropoliteni" QSC</div><a href="../index.html">Ana Səhifə</a></div></header>
+<div class="r" style="align-items:center;justify-content:space-between;flex-wrap:nowrap"><h1 style="margin:0;white-space:nowrap;font-size:18px">Bənövşəyi xətt</h1><select id="gun" aria-label="Günlər" style="min-width:0;font-size:14px;padding:8px 4px" onchange="gun=+this.value;$('al').innerHTML='';draw()"><option value="0">İş günləri</option><option value="1">Şənbə-Bazar günləri</option></select></div><nav id="n"></nav><div class="g"><button id="sb" style="grid-column:1/-1" onclick="sig()">Siqnal: OFF</button></div><div id="al" role="alert"></div><div id="v"></div>
+<script src="./app.js"></script></body></html>
