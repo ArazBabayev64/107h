@@ -1,4 +1,4 @@
-const CACHE_NAME = "hsmm-v43";
+const CACHE_NAME = "hsmm-v45";
 const ASSETS = [
   "./",
   "./index.html",
@@ -26,7 +26,9 @@ const ASSETS = [
   "./qrafik/style.css",
   "./qrafik/app.js",
   "./qrafik/images/qrafik-1.jpg",
-  "./qrafik/images/qrafik-2.jpg"
+  "./qrafik/images/qrafik-2.jpg",
+  "./qrafik/images/sb-1.jpg",
+  "./qrafik/images/sb-2.jpg"
 ];
 
 self.addEventListener("install", e => {
