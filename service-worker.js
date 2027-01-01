@@ -1,4 +1,4 @@
-const CACHE_NAME = "hsmm-v41";
+const CACHE_NAME = "hsmm-v42";
 const ASSETS = [
   "./",
   "./index.html",
@@ -21,7 +21,12 @@ const ASSETS = [
   "./manifest.json",
   "./icons/icon-192.png",
   "./icons/icon-512.png",
-  "./icons/metro-logo-sheffaf.png"
+  "./icons/metro-logo-sheffaf.png",
+  "./qrafik/benovsheyi-xett.html",
+  "./qrafik/style.css",
+  "./qrafik/app.js",
+  "./qrafik/images/qrafik-1.jpg",
+  "./qrafik/images/qrafik-2.jpg"
 ];
 
 self.addEventListener("install", e => {
