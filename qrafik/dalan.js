@@ -10,7 +10,7 @@ let dlAktiv=false,dlTest=null,dlTimer;
 const dlSxem=sxem;
 sxem=function(c){
  const M=[];
- for(const e of L){const q=c-e.t-5.5;if(e.k==0&&q>=.7&&q<2)M.push({r:DL.g4,n:e.n,s:Math.max(0,q-1),giris:1})}
+ for(const e of L){const q=c-e.t-5.5;if(e.k==0&&q>=0&&q<2)M.push({r:DL.g4,n:e.n,s:Math.max(0,q-1),giris:1})}
  for(const e of U){const q=c-e.t;if(e.k==0&&q>=-2.3&&q<-1)M.push({r:DL.c4,n:e.n,s:Math.max(0,q+2)})}
  // 8 Noyabr 1-ci dalan (B svetoforunun arxası) → II baş yol
  for(const e of L){const w=c-e.t;if(w>=-.9&&w<0&&U.some(u=>u.n==e.n&&u.t+6.5<=e.t-.7&&e.t-u.t<40))M.push({r:DL.n1,n:e.n,s:Math.max(0,(w+.7)/.7),n8:1})}
