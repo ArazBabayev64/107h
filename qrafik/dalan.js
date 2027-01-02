@@ -31,10 +31,8 @@ function dlYollar(){
  // aşağı yol (I)
  ln('M0 1090H1115');if(!m(1))ln('M1112 1090H1162');
  ln(m('b')?'M1160 1090H3440M3490 1090H3850':'M1160 1090H3850');
- // 8 Noyabr dönməsi
- ln('M3345 783L3455 1016');
- if(m('a'))ln('M3290 730H3320L3345 783');
- if(m('b'))ln('M3455 1016L3490 1090H3520');
+ // 8 Noyabr dönməsi: bir bütöv xətt
+ ln((m('a')?'M3290 730H3320':'M3345 783')+(m('b')?'L3490 1090H3520':'L3455 1016'));
  return g}
 let dlAktiv=false;
 const dlSxem=sxem;
@@ -50,6 +48,8 @@ sxem=function(c){
  let s=dlSxem(c);
  const yol=dlYollar();
  s=s.replace(/<path [^>]*\/>/g,'').replace(/<svg[^>]*>/,x=>x+yol);
+ // 2 N-li düymə dönmə xəttinin üstünə düşməsin deyə sağa çəkilir
+ s=s.replace(`<g onclick="sw('a')"`,`<g transform="translate(67 0)" onclick="sw('a')"`);
  P[1]=a1;P[2]=a2;P.a=aa;P.b=ab; // 1 və 2 avtomatik əvvəlki (müsbət) vəziyyətə qayıdır
  let g='';
  for(const m of M){
