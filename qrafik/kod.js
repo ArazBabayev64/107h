@@ -8,7 +8,7 @@ var root=document.documentElement, st=document.createElement('style');
 st.textContent='html{visibility:hidden}#kq{visibility:visible;position:fixed;inset:0;z-index:2147483647;display:flex;align-items:center;justify-content:center;padding:24px;background:#14112b;color:#fff;font:16px system-ui,sans-serif}#kq div{width:100%;max-width:300px;border-top:6px solid #8b5cf6;padding-top:20px}#kq h2{margin:0 0 16px;font-size:22px}#kq input,#kq button{box-sizing:border-box;width:100%;padding:14px;margin-bottom:10px;font-size:18px;border:0;border-radius:8px}#kq button{background:#8b5cf6;color:#fff}#kq a{color:#c4b5fd}#kq p{word-break:break-all}';
 root.appendChild(st);
 var q=document.createElement('div');q.id='kq';
-q.innerHTML='<div><h2>'+(yeni?'Yeni kod yaradın':'Qrafik üçün kod')+'</h2><input type="password" autocomplete="off" aria-label="Kod" placeholder="Kodu yazın"><button type="button">'+(yeni?'Hash yarat':'Daxil ol')+'</button><p role="status"></p><a href="index.html">Ana səhifə</a></div>';
+q.innerHTML='<div><h2>'+(yeni?'Yeni kod yaradın':'Qrafik üçün kod')+'</h2><input type="password" autocomplete="off" aria-label="Kod" placeholder="Kodu yazın"><button type="button">'+(yeni?'Hash yarat':'Daxil ol')+'</button><p role="status"></p><a href="../index.html">Ana səhifə</a></div>';
 root.appendChild(q);
 var i=q.querySelector('input'),m=q.querySelector('p');
 function yoxla(){
