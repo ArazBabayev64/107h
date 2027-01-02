@@ -1,4 +1,4 @@
-const CACHE_NAME = "hsmm-v45";
+const CACHE_NAME = "hsmm-v46";
 const ASSETS = [
   "./",
   "./index.html",
@@ -25,6 +25,7 @@ const ASSETS = [
   "./qrafik/benovsheyi-xett.html",
   "./qrafik/style.css",
   "./qrafik/app.js",
+  "./qrafik/dalan.js",
   "./qrafik/images/qrafik-1.jpg",
   "./qrafik/images/qrafik-2.jpg",
   "./qrafik/images/sb-1.jpg",
