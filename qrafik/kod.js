@@ -1,6 +1,6 @@
 /* Qrafik bölməsi üçün giriş kodu */
 (function(){
-var KOD_HASH='d35fcd8';   /* yeni kodun hash-ini bura yazın */
+var KOD_HASH='4b41463e';   /* yeni kodun hash-ini bura yazın */
 function h(s){let a=2166136261;for(let r=0;r<5000;r++)for(const c of s+'|qrafik|'+r%7){a^=c.charCodeAt(0);a=Math.imul(a,16777619)}return(a>>>0).toString(16)}
 var yeni=location.hash==='#yeni-kod';
 try{if(!yeni&&sessionStorage.getItem('qrafikKod')===KOD_HASH)return}catch(e){}
