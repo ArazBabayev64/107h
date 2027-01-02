@@ -6,7 +6,7 @@ const DL={
  n1:{sw:{a:'−',b:'−'},p:[[3640,1090],[3490,1090],[3455,1030],[3345,790],[3320,730],[3190,730]]},
  c3:{sw:{5:'+',3:'+',1:'−'},p:[[780,967],[1100,967],[1160,1090],[1366,1090]]}};
 const dlNoqte=(p,r)=>{const len=p.slice(1).map((q,i)=>Math.hypot(q[0]-p[i][0],q[1]-p[i][1]));let d=r*len.reduce((a,b)=>a+b,0),i=0;while(i<len.length-1&&d>len[i])d-=len[i++];const k=Math.min(1,d/len[i]);return[p[i][0]+(p[i+1][0]-p[i][0])*k,p[i][1]+(p[i+1][1]-p[i][1])*k]};
-let dlAktiv=false,dlTest=null,dlTimer;
+let dlAktiv=false;
 const dlSxem=sxem;
 sxem=function(c){
  const M=[];
@@ -15,7 +15,6 @@ sxem=function(c){
  // 8 Noyabr 1-ci dalan (B svetoforunun arxası) → II baş yol
  for(const e of L){const w=c-e.t;if(w>=-.9&&w<0&&U.some(u=>u.n==e.n&&u.t+6.5<=e.t-.7&&e.t-u.t<40))M.push({r:DL.n1,n:e.n,s:Math.max(0,(w+.7)/.7),n8:1})}
  dlAktiv=M.length>0;
- if(dlTest)M.push({r:DL[dlTest.k],n:'S',s:Math.max(0,Math.min(1,(Date.now()-dlTest.t-1500)/6000))});
  const a1=P[1],a2=P[2],aa=P.a,ab=P.b;
  M.forEach(m=>Object.assign(P,m.r.sw));
  let s=dlSxem(c);
@@ -35,10 +34,4 @@ sxem=function(c){
   g+=`<rect x="${X-30}" y="${Y-21}" width="60" height="42" fill="#6b2fa0"/><text x="${X}" y="${Y+10}" text-anchor="middle" font-size="28" fill="#fff">${m.n}</text>`}
  return s.replace('</svg>',g+'</svg>')};
 setInterval(()=>{if(tab==0&&dlAktiv)draw()},1000);
-// Sınaq: qatar olmadan marşrutu yoxlamaq üçün
-function sinaq(k){clearInterval(dlTimer);dlTest={k,t:Date.now()};draw();go(k=='n1'?3400:1150);
- dlTimer=setInterval(()=>{if(Date.now()-dlTest.t>9000){clearInterval(dlTimer);dlTest=null}if(tab==0)draw()},200)}
-const dlDraw=draw;
-draw=function(){dlDraw();
- if(tab==0)$('v').insertAdjacentHTML('beforeend','<p><b>Sınaq (qatar S)</b></p><div class="g">'+[['g4','4-cü dalana giriş'],['c4','4-cü dalandan çıxış'],['g3','3-cü dalana giriş'],['c3','3-cü dalandan çıxış'],['n1','8 Noyabr 1-ci dalandan II yola']].map(([k,l])=>btn(l,dlTest&&dlTest.k==k,`sinaq('${k}')`)).join('')+'</div>')};
 draw();
