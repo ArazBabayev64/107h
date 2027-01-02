@@ -1,11 +1,41 @@
 // Avtovağzal dalanı: yolayrıcıları və qatarın hərəkəti
 const DL={
  g4:{sw:{2:'−',4:'+',6:'+'},p:[[1366,730],[1175,730],[1100,857],[780,857]]},
- g3:{sw:{2:'−',4:'−',5:'−'},p:[[1366,730],[1175,730],[1100,857],[1045,857],[1022,887],[968,940],[945,967],[780,967]]},
- c4:{sw:{6:'−',3:'−',1:'−'},p:[[780,857],[945,857],[968,882],[1022,942],[1045,967],[1100,967],[1160,1090],[1366,1090]]},
- n1:{sw:{a:'−',b:'−'},p:[[3640,1090],[3490,1090],[3455,1030],[3345,790],[3320,730],[3190,730]]},
+ g3:{sw:{2:'−',4:'−',5:'−'},p:[[1366,730],[1175,730],[1100,857],[1045,857],[945,967],[780,967]]},
+ c4:{sw:{6:'−',3:'−',1:'−'},p:[[780,857],[945,857],[1045,967],[1100,967],[1160,1090],[1366,1090]]},
+ n1:{sw:{a:'−',b:'−'},p:[[3640,1090],[3490,1090],[3320,730],[3190,730]]},
  c3:{sw:{5:'+',3:'+',1:'−'},p:[[780,967],[1100,967],[1160,1090],[1366,1090]]}};
 const dlNoqte=(p,r)=>{const len=p.slice(1).map((q,i)=>Math.hypot(q[0]-p[i][0],q[1]-p[i][1]));let d=r*len.reduce((a,b)=>a+b,0),i=0;while(i<len.length-1&&d>len[i])d-=len[i++];const k=Math.min(1,d/len[i]);return[p[i][0]+(p[i+1][0]-p[i][0])*k,p[i][1]+(p[i+1][1]-p[i][1])*k]};
+// Bütün yollar: hər dönmə bir bütöv xətdir, küncləri yuvarlaqdır
+function dlYollar(){
+ const m=n=>P[n]=='−';let g='';
+ const ln=d=>g+=`<path d="${d}" stroke="#888" stroke-width="13" fill="none" stroke-linejoin="round"/>`;
+ // yuxarı yol (II)
+ ln('M0 730H1125');
+ ln(m('a')?'M1175 730H3320M3370 730H3850':'M1175 730H3850');
+ if(!m(2))ln('M1120 730H1180');
+ // Dalan 4 və 2 N-li dönmə
+ ln('M722 857H945');
+ const o1=m(6)?990:945,o2=m(4)?1000:1045;if(o2-o1>20)ln(`M${o1} 857H${o2}`);
+ ln('M1045 857H1100L1175 730'+(m(2)?'H1215':''));
+ // Dalan 3 və 1 N-li dönmə
+ ln('M722 967H945');
+ const a1=m(5)?990:945,a2=m(3)?1000:1045;if(a2-a1>20)ln(`M${a1} 967H${a2}`);
+ ln('M1045 967H1100L1160 1090'+(m(1)?'H1200':''));
+ // xaç: iki düz diaqonal
+ ln('M968 882.3L1022 941.7');ln('M968 941.7L1022 882.3');
+ if(m(6))ln('M915 857H945L968 882.3');
+ if(m(3))ln('M1022 941.7L1045 967H1075');
+ if(m(5))ln('M915 967H945L968 941.7');
+ if(m(4))ln('M1022 882.3L1045 857H1075');
+ // aşağı yol (I)
+ ln('M0 1090H1115');if(!m(1))ln('M1112 1090H1162');
+ ln(m('b')?'M1160 1090H3440M3490 1090H3850':'M1160 1090H3850');
+ // 8 Noyabr dönməsi
+ ln('M3345 783L3455 1016');
+ if(m('a'))ln('M3290 730H3320L3345 783');
+ if(m('b'))ln('M3455 1016L3490 1090H3520');
+ return g}
 let dlAktiv=false;
 const dlSxem=sxem;
 sxem=function(c){
@@ -18,11 +48,8 @@ sxem=function(c){
  const a1=P[1],a2=P[2],aa=P.a,ab=P.b;
  M.forEach(m=>Object.assign(P,m.r.sw));
  let s=dlSxem(c);
- // çevrilmiş yoldəyişəndə düz yol kəsilir
- if(P[5]=='−')s=s.replace('d="M722 967H1020"','d="M722 967H945L968 940M990 967H1020"');
- if(P[4]=='−')s=s.replace('d="M975 857H1100L1175 730"','d="M975 857H1000M1022 887L1045 857H1100L1175 730"');
- if(P.a=='−')s=s.replace('M1175 730H3850','M1175 730H3320M3370 730H3850');
- if(P.b=='−')s=s.replace('L1160 1090H3850','L1160 1090H3440M3490 1090H3850');
+ const yol=dlYollar();
+ s=s.replace(/<path [^>]*\/>/g,'').replace(/<svg[^>]*>/,x=>x+yol);
  P[1]=a1;P[2]=a2;P.a=aa;P.b=ab; // 1 və 2 avtomatik əvvəlki (müsbət) vəziyyətə qayıdır
  let g='';
  for(const m of M){
